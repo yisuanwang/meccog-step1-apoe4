@@ -1,0 +1,2261 @@
+{
+  "total_cached_papers": 99,
+  "full_text_count": 67,
+  "abstract_only_count": 32,
+  "route_counts": {
+    "abstract_only": 32,
+    "EuropePMC_fullTextXML": 50,
+    "NCBI_PMC_efetch_XML": 17
+  },
+  "papers": {
+    "10380922": {
+      "pmid": "10380922",
+      "pmcid": "",
+      "doi": "10.1016/s0092-8674(00)80782-5",
+      "pubYear": "1999",
+      "journal": "Cell",
+      "title": "Reeler/Disabled-like disruption of neuronal migration in knockout mice lacking the VLDL receptor and ApoE receptor 2.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 921,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "bronze"
+        }
+      ]
+    },
+    "10571241": {
+      "pmid": "10571241",
+      "pmcid": "",
+      "doi": "10.1016/s0896-6273(00)80861-2",
+      "pubYear": "1999",
+      "journal": "Neuron",
+      "title": "Direct binding of Reelin to VLDL receptor and ApoE receptor 2 induces tyrosine phosphorylation of disabled-1 and modulates tau phosphorylation.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1030,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "bronze"
+        }
+      ]
+    },
+    "12167620": {
+      "pmid": "12167620",
+      "pmcid": "",
+      "doi": "10.1074/jbc.m205147200",
+      "pubYear": "2002",
+      "journal": "The Journal of biological chemistry",
+      "title": "Reelin and ApoE receptors cooperate to enhance hippocampal synaptic plasticity and learning.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1505,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "15269217": {
+      "pmid": "15269217",
+      "pmcid": "",
+      "doi": "10.1074/jbc.m407963200",
+      "pubYear": "2004",
+      "journal": "The Journal of biological chemistry",
+      "title": "ABCA1 is required for normal central nervous system ApoE levels and for lipidation of astrocyte-secreted apoE.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1368,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "15269218": {
+      "pmid": "15269218",
+      "pmcid": "",
+      "doi": "10.1074/jbc.m407962200",
+      "pubYear": "2004",
+      "journal": "The Journal of biological chemistry",
+      "title": "Deficiency of ABCA1 impairs apolipoprotein E metabolism in brain.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1481,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "15475580": {
+      "pmid": "15475580",
+      "pmcid": "PMC1305022",
+      "doi": "10.1529/biophysj.104.046813",
+      "pubYear": "2005",
+      "journal": "Biophysical journal",
+      "title": "Structural variation in human apolipoprotein E3 and E4: secondary structure, tertiary structure, and size distribution.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1738,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC1305022&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 9688
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "bronze"
+        }
+      ]
+    },
+    "15485881": {
+      "pmid": "15485881",
+      "pmcid": "",
+      "doi": "10.1074/jbc.m409324200",
+      "pubYear": "2004",
+      "journal": "The Journal of biological chemistry",
+      "title": "Impaired recycling of apolipoprotein E4 is associated with intracellular cholesterol accumulation.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1483,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "15837562": {
+      "pmid": "15837562",
+      "pmcid": "",
+      "doi": "10.1016/j.nbd.2004.11.005",
+      "pubYear": "2005",
+      "journal": "Neurobiology of disease",
+      "title": "Production and characterization of astrocyte-derived human apolipoprotein E isoforms from immortalized astrocytes and their interactions with amyloid-beta.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1102,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "green"
+        }
+      ]
+    },
+    "16102539": {
+      "pmid": "16102539",
+      "pmcid": "",
+      "doi": "10.1016/j.neuron.2005.07.007",
+      "pubYear": "2005",
+      "journal": "Neuron",
+      "title": "Modulation of synaptic plasticity and memory by Reelin involves differential splicing of the lipoprotein receptor Apoer2.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1005,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "bronze"
+        }
+      ]
+    },
+    "16148228": {
+      "pmid": "16148228",
+      "pmcid": "PMC6725528",
+      "doi": "10.1523/jneurosci.1951-05.2005",
+      "pubYear": "2005",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "title": "Reelin modulates NMDA receptor activity in cortical neurons.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1296,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC6725528&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 7811
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "16298992": {
+      "pmid": "16298992",
+      "pmcid": "",
+      "doi": "10.1074/jbc.m506646200",
+      "pubYear": "2006",
+      "journal": "The Journal of biological chemistry",
+      "title": "Reactivity of apolipoprotein E4 and amyloid beta peptide: lysosomal stability and neurodegeneration.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1751,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "16837105": {
+      "pmid": "16837105",
+      "pmcid": "PMC3752940",
+      "doi": "10.1016/j.neurobiolaging.2006.05.024",
+      "pubYear": "2007",
+      "journal": "Neurobiology of aging",
+      "title": "Abeta42 neurotoxicity in primary co-cultures: effect of apoE isoform and Abeta conformation.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1101,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC3752940&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 7948
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "green"
+        }
+      ]
+    },
+    "16890957": {
+      "pmid": "16890957",
+      "pmcid": "",
+      "doi": "10.1016/j.jmb.2006.06.080",
+      "pubYear": "2006",
+      "journal": "Journal of molecular biology",
+      "title": "Amino-terminal domain stability mediates apolipoprotein E aggregation into neurotoxic fibrils.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1159,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "green"
+        }
+      ]
+    },
+    "18202749": {
+      "pmid": "18202749",
+      "pmcid": "PMC2200302",
+      "doi": "10.1172/jci33622",
+      "pubYear": "2008",
+      "journal": "The Journal of clinical investigation",
+      "title": "Overexpression of ABCA1 reduces amyloid deposition in the PDAPP mouse model of Alzheimer disease.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1445,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC2200302&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 9826
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "bronze"
+        }
+      ]
+    },
+    "20547867": {
+      "pmid": "20547867",
+      "pmcid": "PMC2900641",
+      "doi": "10.1073/pnas.0914984107",
+      "pubYear": "2010",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "title": "ApoE4 reduces glutamate receptor function and synaptic plasticity by selectively impairing ApoE receptor recycling.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1204,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC2900641&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 8078
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "green"
+        }
+      ]
+    },
+    "21699199": {
+      "pmid": "21699199",
+      "pmcid": "",
+      "doi": "10.1021/bi2006702",
+      "pubYear": "2011",
+      "journal": "Biochemistry",
+      "title": "Self-association and stability of the ApoE isoforms at low pH: implications for ApoE-lipid interactions.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1584,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": false,
+          "oa_status": "closed"
+        }
+      ]
+    },
+    "22238606": {
+      "pmid": "22238606",
+      "pmcid": "PMC3251589",
+      "doi": "10.1371/journal.pone.0029385",
+      "pubYear": "2012",
+      "journal": "PloS one",
+      "title": "Low density lipoprotein receptor-related protein 1 dependent endosomal trapping and recycling of apolipoprotein E.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 33403,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3251589/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 93581
+        }
+      ]
+    },
+    "23132858": {
+      "pmid": "23132858",
+      "pmcid": "PMC3531774",
+      "doi": "10.1074/jbc.m112.420224",
+      "pubYear": "2012",
+      "journal": "The Journal of biological chemistry",
+      "title": "Differential regulation of amyloid-β endocytic trafficking and lysosomal degradation by apolipoprotein E isoforms.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1525,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC3531774&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 9784
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "25207746": {
+      "pmid": "25207746",
+      "pmcid": "PMC4196732",
+      "doi": "10.1021/bi5008172",
+      "pubYear": "2014",
+      "journal": "Biochemistry",
+      "title": "The binding of apolipoprotein E to oligomers and fibrils of amyloid-β alters the kinetics of amyloid aggregation.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 35558,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4196732/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 109982
+        }
+      ]
+    },
+    "25871773": {
+      "pmid": "25871773",
+      "pmcid": "PMC4356137",
+      "doi": "10.1186/s13024-015-0001-3",
+      "pubYear": "2015",
+      "journal": "Molecular neurodegeneration",
+      "title": "Opposing effects of viral mediated brain expression of apolipoprotein E2 (apoE2) and apoE4 on apoE lipidation and Aβ metabolism in apoE4-targeted replacement mice.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 39370,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4356137/fullTextXML",
+          "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC4356137&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 101799
+        }
+      ]
+    },
+    "26374899": {
+      "pmid": "26374899",
+      "pmcid": "PMC4646257",
+      "doi": "10.1074/jbc.m115.679043",
+      "pubYear": "2015",
+      "journal": "The Journal of biological chemistry",
+      "title": "Apolipoprotein E Is a Ligand for Triggering Receptor Expressed on Myeloid Cells 2 (TREM2).",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1329,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC4646257&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 11557
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "26873692": {
+      "pmid": "26873692",
+      "pmcid": "PMC4802440",
+      "doi": "10.1161/jaha.115.002886",
+      "pubYear": "2016",
+      "journal": "Journal of the American Heart Association",
+      "title": "ABCA1-Mediated Cholesterol Efflux Capacity to Cerebrospinal Fluid Is Reduced in Patients With Mild Cognitive Impairment and Alzheimer's Disease.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 29591,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4802440/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 108961
+        }
+      ]
+    },
+    "26923027": {
+      "pmid": "26923027",
+      "pmcid": "",
+      "doi": "10.3233/jad-151101",
+      "pubYear": "2016",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "title": "Impaired Autophagy in APOE4 Astrocytes.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1583,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": false,
+          "oa_status": "closed"
+        }
+      ]
+    },
+    "27559087": {
+      "pmid": "27559087",
+      "pmcid": "PMC5018780",
+      "doi": "10.1073/pnas.1609896113",
+      "pubYear": "2016",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "title": "Novel allele-dependent role for APOE in controlling the rate of synapse pruning by astrocytes.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1679,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC5018780&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 13575
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "green"
+        }
+      ]
+    },
+    "27758770": {
+      "pmid": "27758770",
+      "pmcid": "PMC5123748",
+      "doi": "10.1161/atvbaha.116.308418",
+      "pubYear": "2016",
+      "journal": "Arteriosclerosis, thrombosis, and vascular biology",
+      "title": "Small GTPase ARF6 Regulates Endocytic Pathway Leading to Degradation of ATP-Binding Cassette Transporter A1.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 41087,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC5123748&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 97824
+        }
+      ]
+    },
+    "27931262": {
+      "pmid": "27931262",
+      "pmcid": "PMC5146863",
+      "doi": "10.1186/s13024-016-0138-8",
+      "pubYear": "2016",
+      "journal": "Molecular neurodegeneration",
+      "title": "Glymphatic distribution of CSF-derived apoE into brain is isoform specific and suppressed during sleep deprivation.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 67033,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5146863/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 238218
+        }
+      ]
+    },
+    "28957663": {
+      "pmid": "28957663",
+      "pmcid": "PMC5621659",
+      "doi": "10.1016/j.neuron.2017.09.003",
+      "pubYear": "2017",
+      "journal": "Neuron",
+      "title": "Apolipoprotein E4 Impairs Neuronal Insulin Signaling by Trapping Insulin Receptor in the Endosomes.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 68064,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC5621659&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 167778
+        }
+      ]
+    },
+    "29216449": {
+      "pmid": "29216449",
+      "pmcid": "PMC5948105",
+      "doi": "10.1016/j.neuron.2017.11.013",
+      "pubYear": "2017",
+      "journal": "Neuron",
+      "title": "ApoE4 Accelerates Early Seeding of Amyloid Pathology.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 39704,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC5948105&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 103599
+        }
+      ]
+    },
+    "29311783": {
+      "pmid": "29311783",
+      "pmcid": "PMC5733017",
+      "doi": "10.3389/fnins.2017.00702",
+      "pubYear": "2017",
+      "journal": "Frontiers in neuroscience",
+      "title": "The Endosomal-Lysosomal Pathway Is Dysregulated by <i>APOE4</i> Expression <i>in Vivo</i>.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 30961,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5733017/fullTextXML",
+          "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC5733017&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 129040
+        }
+      ]
+    },
+    "29567836": {
+      "pmid": "29567836",
+      "pmcid": "PMC5936830",
+      "doi": "10.1074/jbc.ra118.002025",
+      "pubYear": "2018",
+      "journal": "The Journal of biological chemistry",
+      "title": "Histone deacetylase-mediated regulation of endolysosomal pH.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1856,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC5936830&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 9147
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "29600961": {
+      "pmid": "29600961",
+      "pmcid": "PMC5919821",
+      "doi": "10.1172/jci96429",
+      "pubYear": "2018",
+      "journal": "The Journal of clinical investigation",
+      "title": "Targeting of nonlipidated, aggregated apoE with antibodies inhibits amyloid accumulation.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1557,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC5919821&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 17053
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "bronze"
+        }
+      ]
+    },
+    "29861287": {
+      "pmid": "29861287",
+      "pmcid": "PMC6023751",
+      "doi": "10.1016/j.neuron.2018.05.008",
+      "pubYear": "2018",
+      "journal": "Neuron",
+      "title": "APOE4 Causes Widespread Molecular and Cellular Alterations Associated with Alzheimer's Disease Phenotypes in Human iPSC-Derived Brain Cell Types.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 76029,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC6023751&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 210369
+        }
+      ]
+    },
+    "29946028": {
+      "pmid": "29946028",
+      "pmcid": "PMC6048470",
+      "doi": "10.1073/pnas.1801612115",
+      "pubYear": "2018",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "title": "Amyloid clearance defect in ApoE4 astrocytes is reversed by epigenetic correction of endosomal pH.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1827,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC6048470&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 10503
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "green"
+        }
+      ]
+    },
+    "29967007": {
+      "pmid": "29967007",
+      "pmcid": "PMC6067075",
+      "doi": "10.1523/jneurosci.2262-17.2018",
+      "pubYear": "2018",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "title": "Human ApoE Isoforms Differentially Modulate Brain Glucose and Ketone Body Metabolism: Implications for Alzheimer's Disease Risk Reduction and Early Intervention.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 2574,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC6067075&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 9001
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "bronze"
+        }
+      ]
+    },
+    "30375977": {
+      "pmid": "30375977",
+      "pmcid": "PMC6261251",
+      "doi": "10.7554/elife.40048",
+      "pubYear": "2018",
+      "journal": "eLife",
+      "title": "Reversal of ApoE4-induced recycling block as a novel prevention approach for Alzheimer's disease.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 66188,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6261251/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 264226
+        }
+      ]
+    },
+    "31051176": {
+      "pmid": "31051176",
+      "pmcid": "PMC6556554",
+      "doi": "10.1016/j.jmb.2019.04.019",
+      "pubYear": "2019",
+      "journal": "Journal of molecular biology",
+      "title": "The Molecular Basis for Apolipoprotein E4 as the Major Risk Factor for Late-Onset Alzheimer's Disease.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 63857,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6556554/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 172142
+        }
+      ]
+    },
+    "31058310": {
+      "pmid": "31058310",
+      "pmcid": "PMC6617784",
+      "doi": "10.1002/1873-3468.13428",
+      "pubYear": "2019",
+      "journal": "FEBS letters",
+      "title": "Apolipoprotein E associated with reconstituted high-density lipoprotein-like particles is protected from aggregation.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 23991,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6617784/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 95709
+        }
+      ]
+    },
+    "31071995": {
+      "pmid": "31071995",
+      "pmcid": "PMC6539603",
+      "doi": "10.3390/ijms20092274",
+      "pubYear": "2019",
+      "journal": "International journal of molecular sciences",
+      "title": "Hidden Aggregation Hot-Spots on Human Apolipoprotein E: A Structural Study.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 31729,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539603/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 162720
+        }
+      ]
+    },
+    "31167810": {
+      "pmid": "31167810",
+      "pmcid": "PMC6672040",
+      "doi": "10.1194/jlr.p091033",
+      "pubYear": "2019",
+      "journal": "Journal of lipid research",
+      "title": "ABCA1- and ABCG1-mediated cholesterol efflux capacity of cerebrospinal fluid is impaired in Alzheimer's disease.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1345,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC6672040&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 10963
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "31641056": {
+      "pmid": "31641056",
+      "pmcid": "PMC6880458",
+      "doi": "10.1523/jneurosci.1400-19.2019",
+      "pubYear": "2019",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 2404,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC6880458&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 11707
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "32517777": {
+      "pmid": "32517777",
+      "pmcid": "PMC7285605",
+      "doi": "10.1186/s13024-020-00382-8",
+      "pubYear": "2020",
+      "journal": "Molecular neurodegeneration",
+      "title": "Sex-dependent calcium hyperactivity due to lysosomal-related dysfunction in astrocytes from APOE4 versus APOE3 gene targeted replacement mice.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 81765,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7285605/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 230849
+        }
+      ]
+    },
+    "32588544": {
+      "pmid": "32588544",
+      "pmcid": "",
+      "doi": "10.1002/alz.12121",
+      "pubYear": "2020",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "title": "Apolipoprotein E4 disrupts the neuroprotective action of sortilin in neuronal lipid metabolism and endocannabinoid signaling.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1105,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "32737755": {
+      "pmid": "32737755",
+      "pmcid": "PMC7614123",
+      "doi": "10.1007/112_2020_25",
+      "pubYear": "2023",
+      "journal": "Reviews of physiology, biochemistry and pharmacology",
+      "title": "Endosomal Acid-Base Homeostasis in Neurodegenerative Diseases.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 74093,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC7614123&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 254338
+        }
+      ]
+    },
+    "33027662": {
+      "pmid": "33027662",
+      "pmcid": "PMC8190562",
+      "doi": "10.1016/j.celrep.2020.108224",
+      "pubYear": "2020",
+      "journal": "Cell reports",
+      "title": "PICALM Rescues Endocytic Defects Caused by the Alzheimer's Disease Risk Factor APOE4.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 38765,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC8190562&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 159056
+        }
+      ]
+    },
+    "33406436": {
+      "pmid": "33406436",
+      "pmcid": "PMC7837265",
+      "doi": "10.1016/j.celrep.2020.108572",
+      "pubYear": "2021",
+      "journal": "Cell reports",
+      "title": "ApoE4 Impairs Neuron-Astrocyte Coupling of Fatty Acid Metabolism.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 79378,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7837265/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 209970
+        }
+      ]
+    },
+    "33450186": {
+      "pmid": "33450186",
+      "pmcid": "PMC7832490",
+      "doi": "10.1016/j.stem.2020.12.018",
+      "pubYear": "2021",
+      "journal": "Cell stem cell",
+      "title": "ApoE-Isoform-Dependent SARS-CoV-2 Neurotropism and Cellular Response.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 58270,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7832490/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 161521
+        }
+      ]
+    },
+    "34450034": {
+      "pmid": "34450034",
+      "pmcid": "PMC8452535",
+      "doi": "10.1016/j.stemcr.2021.07.017",
+      "pubYear": "2021",
+      "journal": "Stem cell reports",
+      "title": "APOE4-carrying human astrocytes oversupply cholesterol to promote neuronal lipid raft expansion and Aβ generation.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 29309,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8452535/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 77912
+        }
+      ]
+    },
+    "34557909": {
+      "pmid": "34557909",
+      "pmcid": "PMC8572006",
+      "doi": "10.1242/jcs.258894",
+      "pubYear": "2021",
+      "journal": "Journal of cell science",
+      "title": "ApoE4 disrupts interaction of sortilin with fatty acid-binding protein 7 essential to promote lipid signaling.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 51560,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8572006/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 134873
+        }
+      ]
+    },
+    "34586832": {
+      "pmid": "34586832",
+      "pmcid": "PMC8824726",
+      "doi": "10.1126/scitranslmed.abc9375",
+      "pubYear": "2021",
+      "journal": "Science translational medicine",
+      "title": "<i>APOE3</i>-Jacksonville (V236E) variant reduces self-aggregation and risk of dementia.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 40854,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC8824726&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 138782
+        }
+      ]
+    },
+    "34617884": {
+      "pmid": "34617884",
+      "pmcid": "PMC8547963",
+      "doi": "10.7554/elife.72034",
+      "pubYear": "2021",
+      "journal": "eLife",
+      "title": "NHE6 depletion corrects ApoE4-mediated synaptic impairments and reduces amyloid plaque load.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 91442,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8547963/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 355694
+        }
+      ]
+    },
+    "34919811": {
+      "pmid": "34919811",
+      "pmcid": "PMC8758949",
+      "doi": "10.1016/j.stemcr.2021.11.007",
+      "pubYear": "2022",
+      "journal": "Stem cell reports",
+      "title": "APOE2, E3, and E4 differentially modulate cellular homeostasis, cholesterol metabolism, and inflammatory response in isogenic iPSC-derived astrocytes.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 59110,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8758949/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 130618
+        }
+      ]
+    },
+    "34949639": {
+      "pmid": "34949639",
+      "pmcid": "PMC8719885",
+      "doi": "10.1073/pnas.2112095118",
+      "pubYear": "2021",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "title": "Neuronal ROS-induced glial lipid droplet formation is altered by loss of Alzheimer's disease-associated genes.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1161,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC8719885&retmode=xml",
+          "status": 200,
+          "has_body": false,
+          "bytes": 17986
+        },
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "green"
+        }
+      ]
+    },
+    "34982109": {
+      "pmid": "34982109",
+      "pmcid": "PMC8917355",
+      "doi": "10.1242/jcs.258687",
+      "pubYear": "2022",
+      "journal": "Journal of cell science",
+      "title": "Isoform-dependent lysosomal degradation and internalization of apolipoprotein E requires autophagy proteins.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 73695,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8917355/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 240950
+        }
+      ]
+    },
+    "35235798": {
+      "pmid": "35235798",
+      "pmcid": "",
+      "doi": "10.1016/j.celrep.2022.110435",
+      "pubYear": "2022",
+      "journal": "Cell reports",
+      "title": "Isoform- and cell-state-specific lipidation of ApoE in astrocytes.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1174,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "gold"
+        }
+      ]
+    },
+    "35351864": {
+      "pmid": "35351864",
+      "pmcid": "PMC8964762",
+      "doi": "10.1038/s41398-022-01881-6",
+      "pubYear": "2022",
+      "journal": "Translational psychiatry",
+      "title": "Effects of APOE4 allelic dosage on lipidomic signatures in the entorhinal cortex of aged mice.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 41216,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8964762/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 167826
+        }
+      ]
+    },
+    "35750033": {
+      "pmid": "35750033",
+      "pmcid": "PMC9340815",
+      "doi": "10.1016/j.cell.2022.05.017",
+      "pubYear": "2022",
+      "journal": "Cell",
+      "title": "Cholesterol and matrisome pathways dysregulated in astrocytes and microglia.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 104888,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC9340815&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 341683
+        }
+      ]
+    },
+    "35931030": {
+      "pmid": "35931030",
+      "pmcid": "PMC9623845",
+      "doi": "10.1016/j.stem.2022.07.005",
+      "pubYear": "2022",
+      "journal": "Cell stem cell",
+      "title": "Lipid accumulation induced by APOE4 impairs microglial surveillance of neuronal-network activity.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 69794,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC9623845&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 218251
+        }
+      ]
+    },
+    "36280236": {
+      "pmid": "36280236",
+      "pmcid": "PMC9897197",
+      "doi": "10.1093/brain/awac309",
+      "pubYear": "2023",
+      "journal": "Brain : a journal of neurology",
+      "title": "Cerebrovascular insulin receptors are defective in Alzheimer's disease.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 58329,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9897197/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 227706
+        }
+      ]
+    },
+    "36358540": {
+      "pmid": "36358540",
+      "pmcid": "PMC9686673",
+      "doi": "10.3390/antiox11112168",
+      "pubYear": "2022",
+      "journal": "Antioxidants (Basel, Switzerland)",
+      "title": "ApoE3 vs. ApoE4 Astrocytes: A Detailed Analysis Provides New Insights into Differences in Cholesterol Homeostasis.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 51200,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9686673/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 174559
+        }
+      ]
+    },
+    "37188781": {
+      "pmid": "37188781",
+      "pmcid": "PMC10202812",
+      "doi": "10.1038/s41591-023-02318-3",
+      "pubYear": "2023",
+      "journal": "Nature medicine",
+      "title": "Resilience to autosomal dominant Alzheimer's disease in a Reelin-COLBOS heterozygous man.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 75424,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10202812/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 158971
+        }
+      ]
+    },
+    "37280636": {
+      "pmid": "37280636",
+      "pmcid": "PMC10245438",
+      "doi": "10.1186/s13024-023-00620-9",
+      "pubYear": "2023",
+      "journal": "Molecular neurodegeneration",
+      "title": "Domino-like effect of C112R mutation on ApoE4 aggregation and its reduction by Alzheimer's Disease drug candidate.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 93543,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10245438/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 253975
+        }
+      ]
+    },
+    "37290814": {
+      "pmid": "37290814",
+      "pmcid": "PMC10250689",
+      "doi": "10.26508/lsa.202201887",
+      "pubYear": "2023",
+      "journal": "Life science alliance",
+      "title": "Apolipoprotein E intersects with amyloid-β within neurons.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 87042,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10250689/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 226405
+        }
+      ]
+    },
+    "37777962": {
+      "pmid": "37777962",
+      "pmcid": "",
+      "doi": "10.1016/j.celrep.2023.113183",
+      "pubYear": "2023",
+      "journal": "Cell reports",
+      "title": "ApoE4-dependent lysosomal cholesterol accumulation impairs mitochondrial homeostasis and oxidative phosphorylation in human astrocytes.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1022,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "gold"
+        }
+      ]
+    },
+    "38217595": {
+      "pmid": "38217595",
+      "pmcid": "PMC10894586",
+      "doi": "10.3233/jad-230514",
+      "pubYear": "2024",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "title": "The Role of Impaired Receptor Trafficking in Mediating the Pathological Effects of APOE4 in Alzheimer's Disease.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 63830,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10894586/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 205440
+        }
+      ]
+    },
+    "38274331": {
+      "pmid": "38274331",
+      "pmcid": "PMC10809977",
+      "doi": "10.7717/peerj.16740",
+      "pubYear": "2024",
+      "journal": "PeerJ",
+      "title": "Regulation of lipid metabolism by APOE4 in intrahepatic cholangiocarcinoma &lt;i&gt;via&lt;/i&gt; the enhancement of ABCA1 membrane expression.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 36516,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10809977/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 128444
+        }
+      ]
+    },
+    "38480892": {
+      "pmid": "38480892",
+      "pmcid": "PMC10990924",
+      "doi": "10.1038/s41586-024-07185-7",
+      "pubYear": "2024",
+      "journal": "Nature",
+      "title": "APOE4/4 is linked to damaging lipid droplets in Alzheimer's disease microglia.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 95619,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10990924/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 186164
+        }
+      ]
+    },
+    "39062513": {
+      "pmid": "39062513",
+      "pmcid": "PMC11274606",
+      "doi": "10.3390/biom14070799",
+      "pubYear": "2024",
+      "journal": "Biomolecules",
+      "title": "OCRL1 Deficiency Affects the Intracellular Traffic of ApoER2 and Impairs Reelin-Induced Responses.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 55400,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11274606/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 246289
+        }
+      ]
+    },
+    "39191400": {
+      "pmid": "39191400",
+      "pmcid": "PMC11404489",
+      "doi": "10.1021/acs.jmedchem.4c00733",
+      "pubYear": "2024",
+      "journal": "Journal of medicinal chemistry",
+      "title": "Nonlipogenic ABCA1 Inducers (NLAI) for Alzheimer's Disease Validated in a Mouse Model Expressing Human &lt;i&gt;APOE3/APOE4&lt;/i&gt;.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 79829,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11404489/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 207176
+        }
+      ]
+    },
+    "39419029": {
+      "pmid": "39419029",
+      "pmcid": "",
+      "doi": "10.1016/j.immuni.2024.09.014",
+      "pubYear": "2024",
+      "journal": "Immunity",
+      "title": "Apolipoprotein E aggregation in microglia initiates Alzheimer's disease pathology by seeding β-amyloidosis.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1062,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": true,
+          "oa_status": "hybrid"
+        }
+      ]
+    },
+    "39528861": {
+      "pmid": "39528861",
+      "pmcid": "PMC11628604",
+      "doi": "10.1038/s44321-024-00162-7",
+      "pubYear": "2024",
+      "journal": "EMBO molecular medicine",
+      "title": "APOE from astrocytes restores Alzheimer's Aβ-pathology and DAM-like responses in APOE deficient microglia.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 115039,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11628604/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 521283
+        }
+      ]
+    },
+    "39532095": {
+      "pmid": "39532095",
+      "pmcid": "PMC11724755",
+      "doi": "10.1016/j.cell.2024.10.027",
+      "pubYear": "2025",
+      "journal": "Cell",
+      "title": "Decreased lipidated ApoE-receptor interactions confer protection against pathogenicity of ApoE and its lipid cargoes in lysosomes.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 115693,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC11724755&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 326076
+        }
+      ]
+    },
+    "39769453": {
+      "pmid": "39769453",
+      "pmcid": "PMC11727783",
+      "doi": "10.3390/ijms252413690",
+      "pubYear": "2024",
+      "journal": "International journal of molecular sciences",
+      "title": "Inhibiting the Cholesterol Storage Enzyme ACAT1/SOAT1 in Aging Apolipoprotein E4 Mice Alters Their Brains' Inflammatory Profiles.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 48301,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11727783/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 179713
+        }
+      ]
+    },
+    "39880097": {
+      "pmid": "39880097",
+      "pmcid": "PMC11879696",
+      "doi": "10.1016/j.jbc.2025.108236",
+      "pubYear": "2025",
+      "journal": "The Journal of biological chemistry",
+      "title": "Apolipoprotein E3 and E4 isoforms exhibit differing effects in countering endotoxins.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 64942,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11879696/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 140146
+        }
+      ]
+    },
+    "39901180": {
+      "pmid": "39901180",
+      "pmcid": "PMC11792374",
+      "doi": "10.1186/s13024-025-00802-7",
+      "pubYear": "2025",
+      "journal": "Molecular neurodegeneration",
+      "title": "Cellular senescence induced by cholesterol accumulation is mediated by lysosomal ABCA1 in APOE4 and AD.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 82739,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11792374/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 219596
+        }
+      ]
+    },
+    "40022442": {
+      "pmid": "40022442",
+      "pmcid": "PMC12414868",
+      "doi": "10.1111/febs.70016",
+      "pubYear": "2025",
+      "journal": "The FEBS journal",
+      "title": "Physical and functional interactions between LDLR family members and CXCR4 in breast cancer.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 32927,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12414868/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 78056
+        }
+      ]
+    },
+    "40457456": {
+      "pmid": "40457456",
+      "pmcid": "PMC12131611",
+      "doi": "10.1186/s12974-025-03470-y",
+      "pubYear": "2025",
+      "journal": "Journal of neuroinflammation",
+      "title": "Inflammation-induced lysosomal dysfunction in human iPSC-derived microglia is exacerbated by APOE 4/4 genotype.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 66350,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12131611/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 187281
+        }
+      ]
+    },
+    "40675218": {
+      "pmid": "40675218",
+      "pmcid": "PMC12357307",
+      "doi": "10.1016/j.jbc.2025.110479",
+      "pubYear": "2025",
+      "journal": "The Journal of biological chemistry",
+      "title": "Neuronal endolysosomal alterations induced by Apolipoprotein E4 emerge over time in primary neurons.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 97694,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12357307/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 204507
+        }
+      ]
+    },
+    "40701521": {
+      "pmid": "40701521",
+      "pmcid": "PMC12391596",
+      "doi": "10.1016/j.jlr.2025.100865",
+      "pubYear": "2025",
+      "journal": "Journal of lipid research",
+      "title": "Cerebrospinal fluid lipoprotein-mediated cholesterol delivery to neurons is impaired in Alzheimer's disease and involves APOE4.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 61309,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12391596/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 149466
+        }
+      ]
+    },
+    "40845853": {
+      "pmid": "40845853",
+      "pmcid": "PMC12447338",
+      "doi": "10.1016/j.stemcr.2025.102607",
+      "pubYear": "2025",
+      "journal": "Stem cell reports",
+      "title": "ApoE4 disrupts intracellular trafficking and iron homeostasis in a reproducible iPSC-based model of human brain endothelial cells.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 67073,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12447338/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 118356
+        }
+      ]
+    },
+    "40958776": {
+      "pmid": "40958776",
+      "pmcid": "PMC12434100",
+      "doi": "10.3389/fncel.2025.1603657",
+      "pubYear": "2025",
+      "journal": "Frontiers in cellular neuroscience",
+      "title": "APOE genotype-dependent differences in human astrocytic energy metabolism.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 53052,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12434100/fullTextXML",
+          "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC12434100&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 169206
+        }
+      ]
+    },
+    "41035826": {
+      "pmid": "41035826",
+      "pmcid": "PMC12479503",
+      "doi": "10.3389/fnagi.2025.1597127",
+      "pubYear": "2025",
+      "journal": "Frontiers in aging neuroscience",
+      "title": "Free-water imaging of the nucleus basalis of Meynert in apolipoprotein E4 carriers.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 41776,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12479503/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 153189
+        }
+      ]
+    },
+    "41102453": {
+      "pmid": "41102453",
+      "pmcid": "PMC12638250",
+      "doi": "10.1038/s42255-025-01389-5",
+      "pubYear": "2025",
+      "journal": "Nature metabolism",
+      "title": "Interaction of sortilin with apolipoprotein E3 enables neurons to use long-chain fatty acids as alternative metabolic fuel.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 126636,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12638250/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 282018
+        }
+      ]
+    },
+    "41103078": {
+      "pmid": "41103078",
+      "pmcid": "PMC12758178",
+      "doi": "10.1080/15548627.2025.2576613",
+      "pubYear": "2025",
+      "journal": "Autophagy",
+      "title": "Lysosomal proteomics reveals mechanisms of neuronal APOE4-associated lysosomal dysfunction.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 112887,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12758178/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 274411
+        }
+      ]
+    },
+    "41103552": {
+      "pmid": "41103552",
+      "pmcid": "PMC12526175",
+      "doi": "10.1088/2515-7620/adf8ae",
+      "pubYear": "2025",
+      "journal": "Environmental research communications",
+      "title": "Short-term exposure to polystyrene microplastics alters cognition, immune, and metabolic markers in an apolipoprotein E (APOE) genotype and sex-dependent manner.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 44037,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12526175/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 130569
+        }
+      ]
+    },
+    "41120278": {
+      "pmid": "41120278",
+      "pmcid": "PMC12540723",
+      "doi": "10.1038/s41420-025-02778-1",
+      "pubYear": "2025",
+      "journal": "Cell death discovery",
+      "title": "APOE4 promotes nigral tau hyperphosphorylation through cholesterol in atherosclerosis.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 37507,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12540723/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 96412
+        }
+      ]
+    },
+    "41382275": {
+      "pmid": "41382275",
+      "pmcid": "PMC12802005",
+      "doi": "10.1186/s12974-025-03639-5",
+      "pubYear": "2025",
+      "journal": "Journal of neuroinflammation",
+      "title": "Microglia-derived APOE2 improves remyelination even in the presence of endogenous APOE4.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 67130,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12802005/fullTextXML",
+          "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC12802005&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 192094
+        }
+      ]
+    },
+    "41466445": {
+      "pmid": "41466445",
+      "pmcid": "PMC12859847",
+      "doi": "10.1186/s12944-025-02842-w",
+      "pubYear": "2025",
+      "journal": "Lipids in health and disease",
+      "title": "The association between APOE allele variants and inflammatory markers in a large-scale Chinese population.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 24025,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12859847/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 83266
+        }
+      ]
+    },
+    "41653210": {
+      "pmid": "41653210",
+      "pmcid": "",
+      "doi": "10.1007/s00438-026-02348-9",
+      "pubYear": "2026",
+      "journal": "Molecular genetics and genomics : MGG",
+      "title": "Circ-FoxO3 alleviates APOE4-induced brain pathology through FoxO3-mediated autophagy.",
+      "isOpenAccess": "N",
+      "inPMC": "N",
+      "has_full_text": false,
+      "access_route": "abstract_only",
+      "text_chars": 1147,
+      "attempts": [
+        {
+          "route": "Unpaywall_metadata",
+          "is_oa": false,
+          "oa_status": "closed"
+        }
+      ]
+    },
+    "41692246": {
+      "pmid": "41692246",
+      "pmcid": "PMC12996666",
+      "doi": "10.1016/j.jlr.2026.101000",
+      "pubYear": "2026",
+      "journal": "Journal of lipid research",
+      "title": "Lipidome and proteome of astrocyte and microglia ApoE lipoprotein reveal differences based on cell type and ApoE isoform.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 89668,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12996666/fullTextXML",
+          "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC12996666&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 213022
+        }
+      ]
+    },
+    "41706741": {
+      "pmid": "41706741",
+      "pmcid": "PMC12915945",
+      "doi": "10.1371/journal.pone.0343155",
+      "pubYear": "2026",
+      "journal": "PloS one",
+      "title": "Role of the endothelial cell apolipoprotein E receptor 2 in modulating the effects of apoE3 and apoE4 on insulin blood-brain barrier transport.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 27409,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12915945/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 154288
+        }
+      ]
+    },
+    "41711348": {
+      "pmid": "41711348",
+      "pmcid": "PMC12964400",
+      "doi": "10.1021/jacs.5c16025",
+      "pubYear": "2026",
+      "journal": "Journal of the American Chemical Society",
+      "title": "Structural Change of ApoE-Lipid Nanoparticles Alters Receptor-Mediated Endocytosis and Induces Endosomal Disruption.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 66796,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12964400/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 145764
+        }
+      ]
+    },
+    "41726734": {
+      "pmid": "41726734",
+      "pmcid": "PMC12917682",
+      "doi": "10.1021/acsomega.5c12353",
+      "pubYear": "2026",
+      "journal": "ACS omega",
+      "title": "Binding of ApoE Isoforms to Aβ Peptides and Effects on Their Fibrillization.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 20250,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917682/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 75734
+        }
+      ]
+    },
+    "41797922": {
+      "pmid": "41797922",
+      "pmcid": "PMC12962117",
+      "doi": "10.1016/j.isci.2026.115035",
+      "pubYear": "2026",
+      "journal": "iScience",
+      "title": "&lt;i&gt;APOE4&lt;/i&gt; drives widespread changes to the hepatic proteome and alters metabolic function.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 81634,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12962117/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 206409
+        }
+      ]
+    },
+    "41867897": {
+      "pmid": "41867897",
+      "pmcid": "PMC13003211",
+      "doi": "10.1093/pnasnexus/pgag053",
+      "pubYear": "2026",
+      "journal": "PNAS nexus",
+      "title": "APOE3 astrocytes can rescue lipid abnormalities and dystrophic neurites of APOE4 human neurons.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 61345,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13003211/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 157076
+        }
+      ]
+    },
+    "41916957": {
+      "pmid": "41916957",
+      "pmcid": "PMC13039503",
+      "doi": "10.1038/s41398-026-04002-9",
+      "pubYear": "2026",
+      "journal": "Translational psychiatry",
+      "title": "Astrocytic APOE3-Christchurch expression ameliorates brain amyloid-β pathology in 5xFAD mice.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 63598,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13039503/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 145986
+        }
+      ]
+    },
+    "41933339": {
+      "pmid": "41933339",
+      "pmcid": "PMC13173787",
+      "doi": "10.1186/s12951-026-04297-2",
+      "pubYear": "2026",
+      "journal": "Journal of nanobiotechnology",
+      "title": "Targeting the HDAC4-NHE6-endosomal pH axis restores amyloid-β clearance and cognitive function in Alzheimer's disease mice.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 60822,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173787/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 164658
+        }
+      ]
+    },
+    "42274838": {
+      "pmid": "42274838",
+      "pmcid": "PMC13260029",
+      "doi": "10.1007/s12035-026-05996-5",
+      "pubYear": "2026",
+      "journal": "Molecular neurobiology",
+      "title": "APOE4-Expressing Astrocytes Exhibit Parkinson's Disease-Related Pathology.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "EuropePMC_fullTextXML",
+      "text_chars": 47712,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13260029/fullTextXML",
+          "status": 200,
+          "has_body": true,
+          "bytes": 132092
+        }
+      ]
+    },
+    "42636814": {
+      "pmid": "42636814",
+      "pmcid": "PMC13528747",
+      "doi": "10.1016/j.stem.2026.08.001",
+      "pubYear": "2026",
+      "journal": "Cell stem cell",
+      "title": "Cholesterol dysregulation in APOE4 astrocytes promotes α-synuclein pathology in miBrains.",
+      "isOpenAccess": "N",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 96098,
+      "attempts": [
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13528747&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 321550
+        }
+      ]
+    },
+    "42660456": {
+      "pmid": "42660456",
+      "pmcid": "PMC13722068",
+      "doi": "10.1016/j.jbc.2026.113494",
+      "pubYear": "2026",
+      "journal": "The Journal of biological chemistry",
+      "title": "Apolipoprotein E lipidation, rather than isoform identity, determines amyloid-β binding and astrocyte clearance.",
+      "isOpenAccess": "Y",
+      "inPMC": "Y",
+      "has_full_text": true,
+      "access_route": "NCBI_PMC_efetch_XML",
+      "text_chars": 79114,
+      "attempts": [
+        {
+          "route": "EuropePMC_fullTextXML",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722068/fullTextXML",
+          "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "route": "NCBI_PMC_efetch_XML",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13722068&retmode=xml",
+          "status": 200,
+          "has_body": true,
+          "bytes": 188596
+        }
+      ]
+    }
+  }
+}

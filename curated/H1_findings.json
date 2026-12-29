@@ -1,0 +1,398 @@
+{
+  "hypothesis_id": "H1",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes reduced endosome pH compared with APOE3.",
+  "papers": [
+    {
+      "pmid": "29946028",
+      "doi": "10.1073/pnas.1801612115",
+      "source_type": "PubMed published",
+      "title": "Amyloid clearance defect in ApoE4 astrocytes is reversed by epigenetic correction of endosomal pH.",
+      "findings": [
+        {
+          "finding_description": "ApoE4 astrocytes exhibit aberrant endosomal acidification (lower endosomal pH) compared with ApoE3 astrocytes, trapping LRP1 intracellularly and impairing cell-surface LRP1 expression and amyloid-beta clearance.",
+          "finding_quote": "Here, we show that aberrant endosomal acidification in ApoE4 astrocytes traps the low-density lipoprotein receptor-related protein (LRP1) within intracellular compartments, leading to loss of surface expression and Aβ clearance.",
+          "finding_summary": "(APOE3 -> APOE4) -> (aberrant endosomal acidification / lower endosome pH -> intracellular LRP1 trapping & reduced Aβ clearance in astrocytes)",
+          "finding_relevance": 0.95,
+          "experimental_system": "Cultured astrocytes expressing human ApoE4 versus ApoE3 (official seed paper; note: full text XML unavailable via open APIs, metadata and quote verified from PubMed/EuropePMC abstract).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 1,
+          "directness_strength": "1 very strong"
+        },
+        {
+          "finding_description": "Pathological endosomal acidification in ApoE4 astrocytes is driven by ApoE4-selective transcriptional downregulation of the endosomal Na+/H+ exchanger NHE6 (proton leak pathway), accompanied by increased nuclear translocation of HDAC4 relative to ApoE3 astrocytes.",
+          "finding_quote": "Pathological endosome acidification is caused by ε4 risk allele-selective down-regulation of the Na+/H+ exchanger isoform NHE6, which functions as a critical leak pathway for endosomal protons.",
+          "finding_summary": "(APOE3 -> APOE4) -> (increased nuclear HDAC4 -> reduced NHE6 proton leak -> pathological endosome acidification)",
+          "finding_relevance": 0.85,
+          "experimental_system": "Cultured ApoE4 versus ApoE3 astrocytes and NHE6 knockout (NHE6KO) mice in vivo (abstract-only access).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 3,
+          "directness_strength": "2 strong"
+        },
+        {
+          "finding_description": "Pharmacological HDAC inhibition restores NHE6 expression and normalizes ApoE4-specific defects in endosomal pH, LRP1 trafficking, and amyloid-beta clearance.",
+          "finding_quote": "HDAC inhibitors that restored NHE6 expression normalized ApoE4-specific defects in endosomal pH, LRP1 trafficking, and amyloid clearance.",
+          "finding_summary": "(HDAC inhibitor in APOE4 astrocytes) -> (restored NHE6 -> normalized endosomal pH, LRP1 surface trafficking & Aβ clearance)",
+          "finding_relevance": 0.80,
+          "experimental_system": "Cultured ApoE4 astrocytes treated with HDAC inhibitors (abstract-only access).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 2,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "40845853",
+      "doi": "10.1016/j.stemcr.2025.102607",
+      "source_type": "PubMed published",
+      "title": "ApoE4 disrupts intracellular trafficking and iron homeostasis in a reproducible iPSC-based model of human brain endothelial cells.",
+      "findings": [
+        {
+          "finding_description": "CONTRADICTING: In non-AD, non-aged isogenic human iPSC-derived brain endothelial cells (iCE-BECs), APOE4 significantly reduces the ratiometric Tf-pHrodo-Red/Tf-Alexa647 fluorescence ratio per endosome compared with APOE3, demonstrating higher (less acidic) early endosomal pH.",
+          "finding_quote": "We found that ApoE4 iCE-BECs had increased signal for each of the Tf-fluorescent conjugates but a lower fluorescence ratio (Figures 5E and 5F). This result points to a higher uptake of Tf and to a higher endosomal pH (i.e., less acidic) in ApoE4 iCE-BECs.",
+          "finding_summary": "(APOE3 -> APOE4) -> (higher / less acidic early endosomal pH in human iPSC brain endothelial cells) [CONTRADICTS H1]",
+          "finding_relevance": 0.92,
+          "experimental_system": "Two isogenic pairs of human iPSC-derived brain endothelial cells (iCE-BECs, APOE3 vs APOE4); live-cell ratiometric imaging after 10 min incubation with 25 ug/mL Transferrin-pHrodo-Red and 25 ug/mL Transferrin-Alexa647 (30 cells/experiment/pair, two-way ANOVA).",
+          "data_location": "Fig 5E-F",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "<0.01",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 1,
+          "directness_strength": "1 very strong"
+        },
+        {
+          "finding_description": "Consistent with impaired endosomal maturation alongside elevated endosomal pH, APOE4 human iCE-BECs display increased EEA1-positive early endosome number, higher EEA1 vesicular intensity, and substantially fewer transferrin sorting tubules than APOE3 cells.",
+          "finding_quote": "Together, these data show that ApoE4 impairs endosomal maturation, which is reflected by enlarged, less acidic endosomes with reduced sorting.",
+          "finding_summary": "(APOE3 -> APOE4) -> (more EEA1+ early endosomes, fewer sorting tubules & less acidic endosomes in human iCE-BECs)",
+          "finding_relevance": 0.65,
+          "experimental_system": "Isogenic human iPSC-derived brain endothelial cells (iCE-BECs, APOE3 vs APOE4); EEA1 immunofluorescence (2 pairs, ~200 cells/condition, two-way ANOVA) and live-cell Tf-Alexa488 sorting tubule imaging (pair 1, 20 videos/experiment, Student's t-test).",
+          "data_location": "Fig 5A-C, Fig 5G-H",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "<0.001",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "32517777",
+      "doi": "10.1186/s13024-020-00382-8",
+      "source_type": "PubMed published",
+      "title": "Sex-dependent calcium hyperactivity due to lysosomal-related dysfunction in astrocytes from APOE4 versus APOE3 gene targeted replacement mice.",
+      "findings": [
+        {
+          "finding_description": "CONTRADICTING: Ratiometric LysoSensor Yellow/Blue DND-160 fluorometry in immortalized astrocytes from human APOE4 versus APOE3 targeted-replacement mice shows a small but statistically significant 0.14 pH unit alkalinization (higher pH) of acidic organelles/lysosomes in APOE4 astrocytes.",
+          "finding_quote": "We found that both APOE3 and APOE4 astrocytes had standard lysosomal-related pH, with a minimal but significant difference of 0.14 pH units between genotypes, APOE4 lysosomes being more alkaline (Fig. 4g).",
+          "finding_summary": "(APOE3 -> APOE4) -> (+0.14 pH units more alkaline acidic organelles/lysosomes in immortalized TR astrocytes) [CONTRADICTS H1]",
+          "finding_relevance": 0.88,
+          "experimental_system": "Immortalized astrocytes derived from human APOE3- and APOE4-targeted-replacement mice; ratiometric LysoSensor Yellow/Blue DND-160 (2 uM) fluorometry (340/390 nm excitation, 535 nm emission) calibrated with monensin/nigericin pH 4.0-6.0 standards; unpaired t-test. Caveat: bulk acidic organelles/lysosomes in immortalized mouse-TR astrocytes, not isolated early endosomes in human astrocytes.",
+          "data_location": "Fig 4g",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 1,
+          "directness_strength": "2 strong"
+        },
+        {
+          "finding_description": "APOE4 immortalized astrocytes express higher levels of V-ATPase subunit V0D1 than APOE3 astrocytes and exhibit bafilomycin A1-sensitive elevation of basal cytosolic Ca2+ (p=0.05), indicating increased V-ATPase proton pumping offset by H+/Ca2+ exchange rather than net luminal hyperacidification.",
+          "finding_quote": "Indeed, the expression of V-ATPase subunit V0D1, which is highly expressed in astrocytes [61], was higher in APOE4 cells than in APOE3 cells (Fig. 4f).",
+          "finding_summary": "(APOE3 -> APOE4) -> (higher V-ATPase V0D1 expression & bafilomycin-sensitive Ca2+ handling without net acidic-organelle pH drop)",
+          "finding_relevance": 0.72,
+          "experimental_system": "Immortalized astrocytes from human APOE3- and APOE4-targeted-replacement mice; Western blot of V-ATPase V0D1 normalized to beta-actin (N=4) and Fura-2/AM Ca2+ imaging with 2 uM bafilomycin A1 (N=3).",
+          "data_location": "Fig 4e-f",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "4",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "41103078",
+      "doi": "10.1080/15548627.2025.2576613",
+      "source_type": "PubMed published",
+      "title": "Lysosomal proteomics reveals mechanisms of neuronal APOE4-associated lysosomal dysfunction.",
+      "findings": [
+        {
+          "finding_description": "CONTRADICTING: Ratiometric OregonGreen-70 kDa dextran pH measurement shows pronounced lysosomal alkalinization in genomic human APOE4-expressing Neuro-2a neuronal cells (pH 5.86) compared with HsAPOE3 (pH 4.30) and parental HsAPOE-/- cells (pH 4.58).",
+          "finding_quote": "We found that HsAPOE4-expressing cells exhibit dramatic lysosomal alkalinization (pH = 5.86) compared to HsAPOE3 (pH = 4.30) cells (Figure 1C–E), reminiscent of previous results in APOE4-expressing astrocyte lysosomes (pH = 5.20, compared to pH = 4.08 in APOE3 astrocytes) [26].",
+          "finding_summary": "(APOE3 -> APOE4) -> (lysosomal alkalinization: pH 4.30 -> pH 5.86 in neuronal cells) [CONTRADICTS H1]",
+          "finding_relevance": 0.85,
+          "experimental_system": "Murine male Neuro-2a neuroblastoma cells stably expressing full-length human APOE3 or APOE4 genomic loci (flanked by 5 kb 5' and 8 kb 3' regions; intact endogenous mouse Apoe); ratiometric OregonGreen-70 kDa dextran pulse-chase with pH-clamped calibration curve; 2-way ANOVA with Bonferroni post-hoc test. Caveat: lysosomal (not early endosomal) pH in murine neuroblastoma cells.",
+          "data_location": "Fig 1C-E",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 1,
+          "directness_strength": "2 strong"
+        },
+        {
+          "finding_description": "CONTRADICTING: HsAPOE4-expressing Neuro-2a cells exhibit significantly reduced LysoTracker Deep Red staining intensity compared with HsAPOE3 cells without any decrease in LAMP1-positive lysosomal density, corroborating impaired endolysosomal acidification.",
+          "finding_quote": "We found that the LysoTracker intensity was significantly reduced in HsAPOE4-expressing cells (Figure 1A,B), suggesting either endolysosomal alkalinization or a reduction in endolysosomal density.",
+          "finding_summary": "(APOE3 -> APOE4) -> (reduced LysoTracker acidification signal at unchanged LAMP1 density in Neuro-2a cells) [CONTRADICTS H1]",
+          "finding_relevance": 0.78,
+          "experimental_system": "HsAPOE3- and HsAPOE4-expressing Neuro-2a cells; LysoTracker Deep Red live staining (bafilomycin A1 negative control) and LAMP1 immunostaining across three independent biological and technical replicates.",
+          "data_location": "Fig 1A-B",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "2 strong"
+        },
+        {
+          "finding_description": "Knockdown of TMED5—which accumulates in HsAPOE4 lysosomes—significantly restores lysosomal acidification (OregonGreen pH and LysoTracker) and cathepsin B proteolysis in HsAPOE4 Neuro-2a cells, whereas TMED5 overexpression reduces LysoTracker staining in HsAPOE3 cells.",
+          "finding_quote": "We confirmed by lysosomal Oregon-green pH measurements that knockdown of TMED5 significantly enhanced lysosomal acidification in HsAPOE4 Neuro-2a cells, while not impacting the lysosomal density (Figure 5C–E).",
+          "finding_summary": "(TMED5 knockdown in APOE4 Neuro-2a) -> (reverses APOE4 lysosomal alkalinization & restores acidification)",
+          "finding_relevance": 0.72,
+          "experimental_system": "HsAPOE4 and HsAPOE3 Neuro-2a neuronal cells with TMED5 siRNA knockdown or TMED5-GFP overexpression; OregonGreen-dextran ratiometric pH and LysoTracker imaging across three independent experiments.",
+          "data_location": "Fig 5A-E, Fig 5J-K",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 2,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "40675218",
+      "doi": "10.1016/j.jbc.2025.110479",
+      "source_type": "PubMed published",
+      "title": "Neuronal endolysosomal alterations induced by Apolipoprotein E4 emerge over time in primary neurons.",
+      "findings": [
+        {
+          "finding_description": "CONTRADICTING: Aged primary hippocampal/cortical neurons (25-26 DIV) from human APOE4-KI mouse embryos exhibit 35.6% lower total LysoTracker Red intensity per cell body (p=0.0059) and 19.8% fewer LysoTracker-positive acidic vesicles (p=0.011) than APOE3-KI neurons despite unchanged LAMP1-positive vesicle number.",
+          "finding_quote": "Remarkedly, similar to the DQ BSA results, we detected a 19.8% lower number of LysoTracker positive vesicles (p = 0.011) and a 35.6% lower total LysoTracker intensity per neuronal cell body (p = 0.0059) in ApoE4 compared to ApoE3 neurons (Fig. 4, I–K), supporting the scenario that ApoE4 neurons, after longer time in culture, have lower number of active degradative compartments.",
+          "finding_summary": "(APOE3 -> APOE4) -> (35.6% lower total LysoTracker intensity & 19.8% fewer acidic vesicles in 25-26 DIV primary neurons) [CONTRADICTS H1]",
+          "finding_relevance": 0.80,
+          "experimental_system": "Primary hippocampal/cortical mixed brain cultures from E15-E17 human APOE3-KI, APOE4-KI, and APOE-KO mouse embryos transduced with synapsin-I-GFP and aged to 25-26 DIV; live-cell Operetta CLS high-content imaging with LysoTracker Red DND-99 (6-10 FOV/embryo, N=6 embryos; Kruskal-Wallis with Dunn's post hoc test). Caveat: aged-in-culture mouse-TR neurons, acidic late endolysosomes.",
+          "data_location": "Fig 4I-K",
+          "effect_size": "35.6%",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "0.0059",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "6",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "42274838",
+      "doi": "10.1007/s12035-026-05996-5",
+      "source_type": "PubMed published",
+      "title": "APOE4-Expressing Astrocytes Exhibit Parkinson's Disease-Related Pathology.",
+      "findings": [
+        {
+          "finding_description": "CONTRADICTING: Flow cytometry of LysoTracker staining reveals significantly lower LysoTracker signal (indicating impaired lysosomal acidity) in human APOE4-expressing astrocytes compared with APOE3-expressing astrocytes.",
+          "finding_quote": "Moreover, APOE3-expressing astrocytes showed higher lysosomal activity as indicated by higher lysotracker signal compared to APOE4-expressing cells (Fig. 4D).",
+          "finding_summary": "(APOE3 -> APOE4) -> (lower LysoTracker signal / impaired lysosomal acidity in APOE4 astrocytes) [CONTRADICTS H1]",
+          "finding_relevance": 0.78,
+          "experimental_system": "Cultured astrocytes expressing human APOE3 versus APOE4; 60 nM LysoTracker staining for 30 min analyzed by FACScan flow cytometry (n=3, ratio paired t-test). Note: Discussion confirms 'APOE4 cells exhibited impaired lysosomal acidity' (Fig 4B caption contains a typographical inversion).",
+          "data_location": "Fig 4D",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "<0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "29567836",
+      "doi": "10.1074/jbc.ra118.002025",
+      "source_type": "PubMed published",
+      "title": "Histone deacetylase-mediated regulation of endolysosomal pH.",
+      "findings": [
+        {
+          "finding_description": "Pharmacological targeting of the CREB/HDAC transcriptional pathway to increase NHE6 expression regulates endosomal pH and rescues defective amyloid-beta clearance in an ApoE4 astrocyte model.",
+          "finding_quote": "Of note, pharmacological targeting of the CREB pathway to increase NHE6 expression helped regulate endosomal pH and correct defective clearance of amyloid Aβ in an apoE4 astrocyte model of Alzheimer's disease.",
+          "finding_summary": "(CREB/HDAC modulation -> increased NHE6 in APOE4 astrocytes) -> (regulated endosomal pH & corrected Aβ clearance)",
+          "finding_relevance": 0.75,
+          "experimental_system": "ApoE4 astrocyte cell culture model alongside yeast, Drosophila, and mouse bioinformatics/experimental validation of HDAC-CREB-NHE6 regulation (abstract-only access).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 2,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "34617884",
+      "doi": "10.7554/elife.72034",
+      "source_type": "PubMed published",
+      "title": "NHE6 depletion corrects ApoE4-mediated synaptic impairments and reduces amyloid plaque load.",
+      "findings": [
+        {
+          "finding_description": "MECHANISTIC COUNTERPOINT: Genetic knockout of NHE6 (Slc9a6-) significantly lowers early endosomal vesicular pH in fibroblasts (Vamp3-pHluorin2, p<0.01) and completely restores ApoE4-impaired surface recycling of Apoer2, GluN2B, GluA1, and GluA2/3 in primary neurons, indicating endosomal acidification rescues rather than causes ApoE4 neuronal trafficking defects.",
+          "finding_quote": "We found a significantly reduced number of vesicles with pH 6.4 and above in Slc9a6- fibroblasts when compared to control (Figure 2D–F).",
+          "finding_summary": "(NHE6/Slc9a6 KO) -> (lower early endosomal pH -> rescues ApoE4-induced Apoer2/AMPA/NMDA recycling block in primary neurons)",
+          "finding_relevance": 0.76,
+          "experimental_system": "Germline Slc9a6- mouse embryonic fibroblasts (Vamp3-pHluorin2 ratiometric imaging, Student's t-test) and Slc9a6- vs WT primary mouse neurons treated with naturally secreted ApoE3/ApoE4 and Reelin (cell surface biotinylation, n=3 independent experiments).",
+          "data_location": "Fig 2D-F, Fig 4B-F",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "<0.01",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 2,
+          "directness_strength": "3 moderate"
+        },
+        {
+          "finding_description": "MECHANISTIC COUNTERPOINT: Conditional adult knockout of NHE6 (Slc9a6fl;CAG-CreERT2) in 3-month-old human APOE4 knock-in mice restores Reelin-enhanced hippocampal LTP that is otherwise blocked by ApoE4.",
+          "finding_quote": "Importantly, in ApoeAPOE4;Slc9a6fl;CAG-CreERT2 mice Reelin was able to enhance theta burst-induced potentiation (D, H).",
+          "finding_summary": "(Adult NHE6 cKO -> endosomal acidification in APOE4-KI mice) -> (rescues Reelin-potentiated hippocampal LTP)",
+          "finding_relevance": 0.68,
+          "experimental_system": "Acute hippocampal slices from 3-month-old homozygous human APOE3-KI and APOE4-KI mice crossed with tamoxifen-inducible Slc9a6fl;CAG-CreERT2 (tamoxifen at 6-8 weeks); extracellular field LTP recordings +/- Reelin (Student's t-test).",
+          "data_location": "Fig 5C-D, Fig 5G-H",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "<0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 4,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "30375977",
+      "doi": "10.7554/elife.40048",
+      "source_type": "PubMed published",
+      "title": "Reversal of ApoE4-induced recycling block as a novel prevention approach for Alzheimer's disease.",
+      "findings": [
+        {
+          "finding_description": "MECHANISTIC COUNTERPOINT: Endosomal acidification via pharmacological NHE inhibition (EMD87580) or selective shRNA knockdown of NHE6 (>90% reduction, but not NHE1/5/7/8/9) rescues ApoE4-induced intracellular trapping of Apoer2 and glutamate receptors in primary neurons, and this rescue is dose-dependently negated by the V-ATPase inhibitor bafilomycin.",
+          "finding_quote": "EMD87580 and the NHE6-specific shRNAs completely restored Apoer2 and glutamate receptor surface expression, while the scrambled shRNA had no effect (Panel B and quantified in Panels C-F).",
+          "finding_summary": "(NHE6 inhibition/shRNA -> lower endosomal pH in ApoE4 neurons) -> (restores Apoer2, GluN2B, GluA1, GluA2/3 surface recycling; blocked by bafilomycin)",
+          "finding_relevance": 0.74,
+          "experimental_system": "Primary rat cortical neurons treated with cell-derived ApoE3 or ApoE4 conditioned media and Reelin, +/- EMD87580, +/- bafilomycin A1, or lentiviral shNHE6 a/b/c (>90% knockdown); cell-surface biotinylation immunoblotting (n=3 independent experiments; one-way ANOVA with Dunnett's post-hoc test or Student's t-test).",
+          "data_location": "Fig 4B-I, Fig 5A-D, Fig 6A-F",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "<0.001",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 2,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "40457456",
+      "doi": "10.1186/s12974-025-03470-y",
+      "source_type": "PubMed published",
+      "title": "Inflammation-induced lysosomal dysfunction in human iPSC-derived microglia is exacerbated by APOE 4/4 genotype.",
+      "findings": [
+        {
+          "finding_description": "INDIRECT CONTRADICTING: Under basal non-AD conditions, human iPSC-derived APOE4/4 microglia exhibit significantly lower pHrodo-dextran (pH-sensitive acidic endolysosomal indicator) fluorescence over 20 h (time x genotype p=0.01) and lower lysosomal proteolytic degradation than APOE3/3 microglia.",
+          "finding_quote": "Under basal conditions, pinocytosis was significantly reduced in E4/E4 iMGs compared to E3/E3 iMGs (two-way repeated measures ANOVA, time x genotype p = 0.01; Fig. 1J, L).",
+          "finding_summary": "(APOE3/3 -> APOE4/4) -> (reduced basal pHrodo-dextran endo-lysosomal signal & lower lysosomal degradation in human iPSC microglia)",
+          "finding_relevance": 0.68,
+          "experimental_system": "Human iPSC-derived microglia-like cells (iMGs) from 8 APOE3/3 and 6 APOE4/4 human iPSC lines; IncuCyte S3 live imaging with 10 kDa pHrodo Red/Green dextran (20 h) and Abcam lysosomal degradation flow cytometry. Caveat: pHrodo-dextran fluorescence reflects combined fluid-phase uptake and acidic compartment pH.",
+          "data_location": "Fig 1G-L",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "0.01",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "6-8",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "41933339",
+      "doi": "10.1186/s12951-026-04297-2",
+      "source_type": "PubMed published",
+      "title": "Targeting the HDAC4-NHE6-endosomal pH axis restores amyloid-β clearance and cognitive function in Alzheimer's disease mice.",
+      "findings": [
+        {
+          "finding_description": "SUPPORTING NHE6-pH MECHANISM: Lentiviral knockdown of NHE6 in mouse C8-D1A astrocytes and BV2 microglia significantly lowers endosomal pH (measured with pH-sensitive FITC-transferrin), whereas NHE6 overexpression causes endosomal deacidification.",
+          "finding_quote": "Compared to untreated cells, the pH level was significantly reduced in NHE6-knockdown C8-D1A and BV2 cells (Fig. 2g-i). Compared to the control group, the NHE6 OE group exhibited significant deacidification of pH (Fig. S4d and e).",
+          "finding_summary": "(NHE6 knockdown in C8-D1A astrocytes & BV2 microglia) -> (significantly reduced endosomal pH; reversed by NHE6 overexpression)",
+          "finding_relevance": 0.62,
+          "experimental_system": "Mouse C8-D1A astrocyte and BV2 microglial cell lines transduced with LV-NHE6 KD-mCherry (MOI 150) or NHE6 overexpression; endosomal pH assayed with 75 ug/mL FITC-transferrin via microscopy (n=6) and flow cytometry (n=3). Caveat: direct NHE6 perturbation in mouse glial lines without APOE4 vs APOE3 comparison.",
+          "data_location": "Fig 2g-i, Fig S4d-e",
+          "effect_size": "N/A",
+          "effect_size_provenance": "not_found_in_source",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "3-6",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 2,
+          "directness_strength": "4 weak"
+        },
+        {
+          "finding_description": "SUPPORTING HDAC4-NHE6 AXIS: In 9-month-old 5xFAD AD model mice, BBB-targeted HDAC4 inhibitor nanoparticles (SAHA@LIPO-ANG2) reduce nuclear HDAC4, elevate brain NHE6 protein ~2-fold, and elevate astrocytic plasma-membrane LRP1 ~2-fold.",
+          "finding_quote": "Western blotting analysis indicated that NHE6 expression was increased approximately twofold following SAHA@LIPO-ANG2 treatment (Fig. 3g and h).",
+          "finding_summary": "(HDAC4 inhibition via SAHA@LIPO-ANG2 in 5xFAD mice) -> (~2x increased NHE6 protein & ~2x increased membrane LRP1)",
+          "finding_relevance": 0.52,
+          "experimental_system": "9-month-old male 5xFAD C57BL/6 AD model mice treated intravenously with SAHA@LIPO-ANG2 vs PBS; cortical/hippocampal Western blot for NHE6 (n=4) and immunofluorescence for LRP1/GFAP (n=5). Caveat: aged amyloidogenic 5xFAD mouse model without APOE isoform comparison.",
+          "data_location": "Fig 3b-c, Fig 3g-h",
+          "effect_size": "2x",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "4",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 4,
+          "directness_strength": "4 weak"
+        }
+      ]
+    }
+  ]
+}

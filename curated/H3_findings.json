@@ -1,0 +1,326 @@
+{
+  "hypothesis_id": "H3",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 undergoes increased aggregation in the endo-lysosome compared with APOE3.",
+  "papers": [
+    {
+      "pmid": "39419029",
+      "doi": "10.1016/j.immuni.2024.09.014",
+      "source_type": "PubMed published",
+      "title": "Apolipoprotein E aggregation in microglia initiates Alzheimer's disease pathology by seeding β-amyloidosis.",
+      "findings": [
+        {
+          "finding_description": "Fibrillary APOE aggregates staining positive for beta-sheet-binding dyes form within the endo-lysosomal system of microglia in amyloidosis mice and human AD autopsies, seeding amyloid-beta pathology (note: abstract establishes microglial endo-lysosomal APOE aggregation but does not explicitly report an APOE4 vs APOE3 non-AD comparison).",
+          "finding_quote": "These APOE aggregates that stained positive for β sheet-binding dyes triggered Aβ amyloidosis within the endo-lysosomal system of microglia, in a process influenced by microglial lipid metabolism and the JAK/STAT signaling pathway.",
+          "finding_summary": "(endocytic uptake of APOE by microglia) -> (beta-sheet-positive fibrillary APOE aggregates in microglial endo-lysosomes seeding Abeta amyloidosis)",
+          "finding_relevance": 0.92,
+          "experimental_system": "HaloTag-APOE knockin mice with Abeta amyloidosis and human AD autopsy brain tissue (official H3 seed paper; abstract-only access via open APIs).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 3,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "39532095",
+      "doi": "10.1016/j.cell.2024.10.027",
+      "source_type": "PubMed published",
+      "title": "Decreased lipidated ApoE-receptor interactions confer protection against pathogenicity of ApoE and its lipid cargoes in lysosomes.",
+      "findings": [
+        {
+          "finding_description": "At lysosomal acidic pH 4.5 (37 C, 4 days), PUFA-cholesteryl-ester lipidated CE(20:4)-ApoE4 forms markedly more pelletable aggregates than CE(20:4)-ApoE3 (which exhibits the lowest aggregation at both pH 7.4 and pH 4.5), whereas POPC-lipidated ApoE without CE(20:4) and CE(18:1)-lipApoE4 show minimal aggregation at pH 4.5.",
+          "finding_quote": "Interestingly, CE(20:4)-ApoE3 demonstrated the lowest aggregation at both pH 7.4 and pH 4.5, while CE(20:4)-ApoE2 exhibited the highest aggregation at pH 7.4 but comparable aggregation as CE(20:4)-ApoE4 at pH 4.5 (Figure 5O–Q, Figure S5K).",
+          "finding_summary": "(lipApoE3 -> lipApoE4 carrying PUFA-CE(20:4) at lysosomal pH 4.5) -> (increased pelletable ApoE4 aggregation vs ApoE3; requires peroxidation-prone PUFA-CE cargo)",
+          "finding_relevance": 0.94,
+          "experimental_system": "Cell-free ultracentrifugation aggregation assay of HEK293-derived CE(20:4)/POPC-lipidated human ApoE isoforms incubated 4 d at 37 C at pH 4.5 vs pH 7.4 (3 independent experiments across 2 batches; controls without CE(20:4) or with CE(18:1) in Fig S5L-M showed minimal aggregation).",
+          "data_location": "Fig 5O-Q, Fig S5K-M",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "2 strong"
+        },
+        {
+          "finding_description": "In non-AD human iPSC-derived neurons (iNeurons), uptake of CE(20:4)-lipidated ApoE4 causes greater perikaryal LAMP1-positive lysosomal lipofuscin accumulation and 4-HNE lipid peroxidation than CE(20:4)-lipidated ApoE3 (ApoE4 > ApoE3 > ApoE2).",
+          "finding_quote": "Lipofuscin appeared mostly perikaryal and localized in LAMP1-positive lysosomes shown by super-resolution imaging (Figure 5C). Perikaryal immunoreactivities for 4-hydroxynonenal (4-HNE), a major peroxidation product of ω−6 fatty acids like arachidonic acid (20:4), also followed the order ApoE4 > ApoE3 > ApoE2 (Figure 5D–E), supporting the role of lipid peroxidation in lipofuscin biogenesis.",
+          "finding_summary": "(CE(20:4)-lipApoE3 -> CE(20:4)-lipApoE4 in human iNeurons) -> (greater LAMP1+ lysosomal lipofuscin & 4-HNE accumulation downstream of acidic ApoE4/PUFA-CE aggregation)",
+          "finding_relevance": 0.80,
+          "experimental_system": "Human NGN2 iPSC-derived neurons (non-AD) treated 7-21 d with CE(20:4)/POPC-lipidated human ApoE4 vs ApoE3 vs ApoE2; super-resolution LAMP1 imaging and 4-HNE immunofluorescence.",
+          "data_location": "Fig 5A-E, Fig S5E-G",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 2,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "34982109",
+      "doi": "10.1242/jcs.258687",
+      "source_type": "PubMed published",
+      "title": "Isoform-dependent lysosomal degradation and internalization of apolipoprotein E requires autophagy proteins.",
+      "findings": [
+        {
+          "finding_description": "Following 24 h internalization in neuron-like ST14A cells, APOE4-mCherry colocalizes significantly more with Rab7-positive late endosomes than EEA1-positive early endosomes (unlike APOE3-mCherry) and increases Rab7 staining intensity per cell, indicating enhanced late-endosomal accumulation/enlargement of APOE4 (aggregation state itself was not directly measured).",
+          "finding_quote": "APOE4 colocalized with late endosomes significantly more than with early endosomes, whereas APOE3 did not. There was also a significantly higher intensity of Rab7 staining per cell in APOE4-treated cells (Fig. 7C), suggesting that late endosomes may be enlarged by internalization of APOE4.",
+          "finding_summary": "(APOE3 -> APOE4 internalization in neuronal ST14A cells) -> (selective Rab7 late-endosome enrichment & increased Rab7 intensity; direct aggregation state not measured)",
+          "finding_relevance": 0.72,
+          "experimental_system": "Immortalized rat striatal neuron-like ST14A cells incubated 24 h with HEK293T conditioned medium containing APOE4-mCherry versus APOE3-mCherry (confocal EEA1/Rab7 immunocytochemistry).",
+          "data_location": "Fig 7C",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "<0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "28957663",
+      "doi": "10.1016/j.neuron.2017.09.003",
+      "source_type": "PubMed published",
+      "title": "Apolipoprotein E4 Impairs Neuronal Insulin Signaling by Trapping Insulin Receptor in the Endosomes.",
+      "findings": [
+        {
+          "finding_description": "In cortical lysates of human APOE-TR mice, detergent-insoluble (guanidine-extracted) aggregated ApoE and the insoluble/soluble ApoE ratio increase significantly with aging (22 vs 3 months) in APOE4-TR mice (with only a weaker trend in APOE3-TR mice), indicating age-dependent brain ApoE4 aggregation rather than prominent insolubility in young 3-month-old mice.",
+          "finding_quote": "Intriguingly, the level of insoluble apoE was significantly increased in aged apoE4-TR mice compared with that in young mice (Figure 7E), leading to an increased insoluble to soluble ratio of apoE with aging (Figure 7F).",
+          "finding_summary": "(young 3 mo -> aged 22 mo APOE4-TR mouse cortex) -> (significant increase in guanidine-insoluble aggregated ApoE4; highlights aging dependence vs non-aged scope)",
+          "finding_relevance": 0.78,
+          "experimental_system": "RIPA (soluble) and guanidine (insoluble) cortical fractions from 3-month-old versus 22-month-old human APOE4-TR and APOE3-TR mice (n=4-6 mice/genotype, ELISA, two-way ANOVA; whole cortex, not isolated endo-lysosomes).",
+          "data_location": "Fig 7E-F",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "<0.01",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "4-6",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "34586832",
+      "doi": "10.1126/scitranslmed.abc9375",
+      "source_type": "PubMed published",
+      "title": "APOE3-Jacksonville (V236E) variant reduces self-aggregation and risk of dementia.",
+      "findings": [
+        {
+          "finding_description": "In a large postmortem human AD brain cohort (n=469), detergent-insoluble formic-acid-extracted ApoE increases and TBS-soluble ApoE decreases in an APOE4 gene-dose-dependent manner, yielding the highest insoluble-to-soluble aggregated ApoE ratio in APOE4 homozygotes (note: aged AD autopsy cortex rather than non-AD isolated endo-lysosomes).",
+          "finding_quote": "Importantly, we showed that apoE levels were increased in detergent-insoluble formic acid (FA) fractions but decreased in TBS-soluble fractions, in an APOE4 gene dose-dependent manner (Fig. S9A). The ratios of insoluble to soluble apoE were highest in patients homozygous for APOE4 and lowest in APOE4 non-carriers (Fig. S9B, C).",
+          "finding_summary": "(human AD brain APOE4 non-carrier -> APOE4 homozygote) -> (gene-dose-dependent increase in insoluble/soluble aggregated ApoE ratio)",
+          "finding_relevance": 0.76,
+          "experimental_system": "Human postmortem AD brain autopsy cohort stratified by APOE genotype (n=469; sequential TBS and formic acid extraction; whole cortical tissue, aged AD cohort).",
+          "data_location": "Fig S9A-C",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "469",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        },
+        {
+          "finding_description": "SEC, chemical cross-linking, and analytical ultracentrifugation confirm that HEK293-secreted and recombinant ApoE4 exists predominantly as self-associated oligomers/aggregates (tetramers at 30 uM), which is converted to monomers/dimers by the protective Jacksonville (V236E) mutation.",
+          "finding_quote": "Cross-linking analysis further demonstrated that apoE4 existed primarily as aggregates, while apoE4-Jac was mostly monomeric (Fig. 4B–C).",
+          "finding_summary": "(WT ApoE4 -> ApoE4-V236E) -> (ablation of ApoE4 self-association/oligomerization in HEK293 conditioned media & recombinant protein)",
+          "finding_relevance": 0.68,
+          "experimental_system": "HEK293 cell conditioned media (SEC and chemical cross-linking) and bacterially expressed recombinant ApoE4 versus ApoE4-V236E (30 uM AUC; neutral pH, cell-free).",
+          "data_location": "Fig 4A-C, Fig S10A",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 4,
+          "directness_strength": "4 weak"
+        }
+      ]
+    },
+    {
+      "pmid": "37280636",
+      "doi": "10.1186/s13024-023-00620-9",
+      "source_type": "PubMed published",
+      "title": "Domino-like effect of C112R mutation on ApoE4 aggregation and its reduction by Alzheimer's Disease drug candidate.",
+      "findings": [
+        {
+          "finding_description": "Static light scattering at 37 C shows increased aggregation of recombinant lipid-free human ApoE4 compared with ApoE3, linked structurally to C112R-driven destabilization exposing a T-shaped dimer self-association interface.",
+          "finding_quote": "Using the static light scattering at 37 °C, we observed increased aggregation of ApoE4 compared to ApoE3, as described previously [33, 34].",
+          "finding_summary": "(recombinant ApoE3 -> ApoE4 at 37 C) -> (increased self-aggregation via C112R conformational destabilization of self-association interface)",
+          "finding_relevance": 0.74,
+          "experimental_system": "Purified recombinant human ApoE4 versus ApoE3 assayed by static light scattering at 37 C (cell-free biophysical system, neutral pH).",
+          "data_location": "Fig S5, Fig S6, Fig 3A-C",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 4,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "31051176",
+      "doi": "10.1016/j.jmb.2019.04.019",
+      "source_type": "PubMed published",
+      "title": "The Molecular Basis for Apolipoprotein E4 as the Major Risk Factor for Late-Onset Alzheimer's Disease.",
+      "findings": [
+        {
+          "finding_description": "At 37 C in phosphate buffer, lipid-free ApoE4 rapidly self-assembles into high-molecular-weight oligomers (>1048 kDa on native PAGE), rapidly increases ThT fluorescence, and forms native-like fibers by TEM within 24 h, whereas ApoE3 displays an extended lag phase with minor elongation over 3 days and ApoE2 remains unaggregated.",
+          "finding_quote": "By 24 h, the majority of the ApoE4 protein formed higher oligomers that did not run through the gel indicating oligomerization of the ApoE4 protein (Fig. 4a).",
+          "finding_summary": "(lipid-free ApoE2/ApoE3 -> ApoE4 at 37 C) -> (rapid >1048 kDa oligomerization and non-amyloid fiber assembly of ApoE4; minor/delayed in ApoE3)",
+          "finding_relevance": 0.76,
+          "experimental_system": "Purified recombinant lipid-free human ApoE2, ApoE3, and ApoE4 incubated in 20 mM phosphate buffer at 37 C for 24 h to 3 days (native PAGE, ThT fluorescence, TEM; neutral pH, cell-free).",
+          "data_location": "Fig 4a-c, Fig S5",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 4,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "31058310",
+      "doi": "10.1002/1873-3468.13428",
+      "source_type": "PubMed published",
+      "title": "Apolipoprotein E associated with reconstituted high-density lipoprotein-like particles is protected from aggregation.",
+      "findings": [
+        {
+          "finding_description": "While lipid-free ApoE at 0.1 mg/mL aggregates in an isoform-dependent order (ApoE4 > ApoE3 > ApoE2, forming amorphous aggregates by TEM), lipidation into HDL-like POPC/cholesterol nanodiscs protects all three isoforms from aggregation (critical physiological boundary condition contradicting aggregation of properly lipidated ApoE).",
+          "finding_quote": "Together, these results suggest that lipid‐free ApoE has the tendency to aggregate in solution at a concentration of 0.1 mg·mL−1, whereas lipidation is capable of impeding this behavior. This tendency is isoform dependent, with the most pronounced aggregation for ApoE4, followed by ApoE3 and ApoE2 (Fig. 3).",
+          "finding_summary": "(lipid-free ApoE4 > ApoE3 > ApoE2 aggregation) vs (reconstituted HDL-like lipidation impedes aggregation across all isoforms; boundary condition)",
+          "finding_relevance": 0.84,
+          "experimental_system": "Purified recombinant human ApoE2, ApoE3, and ApoE4 (0.1 mg/mL in PBS, pH 7.4) either lipid-free or reconstituted into POPC/cholesterol HDL-like particles (FFF-MALS, native PAGE, DLS, TEM; n=2 independent preparations).",
+          "data_location": "Fig 2A-C, Fig 3A-B, Fig 4",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "2",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 4,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "42660456",
+      "doi": "10.1016/j.jbc.2026.113494",
+      "source_type": "PubMed published",
+      "title": "Apolipoprotein E lipidation, rather than isoform identity, determines amyloid-β binding and astrocyte clearance.",
+      "findings": [
+        {
+          "finding_description": "Boundary condition: at low nanomolar concentration (1 nM in PBS pH 7.2) measured by fluorescence correlation spectroscopy (FCS), both unlipidated and POPC/cholesterol-lipidated ApoE2, ApoE3, and ApoE4 exist uniformly with reproducible monomeric hydrodynamic radii (~4 nm) without isoform-specific self-aggregation.",
+          "finding_quote": "Fitting of the FCS autocorrelation curve of ApoE with a one-component diffusion model yielded a uniformly reproducible RH of approximately 4 nm across all three isoforms (Fig. 3B).",
+          "finding_summary": "(1 nM ApoE2/ApoE3/ApoE4 in PBS pH 7.2) -> (uniform monomeric RH ~4 nm with NO isoform-specific aggregation at low nanomolar concentration)",
+          "finding_relevance": 0.68,
+          "experimental_system": "Fluorescence correlation spectroscopy (FCS) of 1 nM Alexa Fluor 488-labeled unlipidated and POPC/cholesterol-lipidated recombinant human ApoE2, ApoE3, and ApoE4 in PBS pH 7.2 (cell-free biophysical boundary condition).",
+          "data_location": "Fig 3A-B",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 4,
+          "directness_strength": "4 weak"
+        }
+      ]
+    },
+    {
+      "pmid": "21699199",
+      "doi": "10.1021/bi2006702",
+      "source_type": "PubMed published",
+      "title": "Self-association and stability of the ApoE isoforms at low pH: implications for ApoE-lipid interactions.",
+      "findings": [
+        {
+          "finding_description": "At lysosomal pH 4.5, full-length ApoE monomer-dimer-tetramer association and dissociation rate constants are 2-10x faster than at pH 7.4 and aggregation beyond the tetrameric state is more evident, accompanied by isoform-dependent conformational stability.",
+          "finding_quote": "At pH 4.5, approximating the pH of the lysosome, rate constants for association and dissociation are 2-10 times faster than those at pH 7.4. Aggregation beyond the tetrameric form is also more evident at lower pH values.",
+          "finding_summary": "(neutral pH 7.4 -> lysosomal pH 4.5) -> (2-10x faster ApoE self-association kinetics & increased aggregation beyond tetramers with isoform-dependent stability)",
+          "finding_relevance": 0.85,
+          "experimental_system": "FRET and urea denaturation biophysical measurements of full-length human ApoE2, ApoE3, and ApoE4 at lysosomal pH 4.5 versus pH 7.4 (cell-free; abstract-only access).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 4,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "16890957",
+      "doi": "10.1016/j.jmb.2006.06.080",
+      "source_type": "PubMed published",
+      "title": "Amino-terminal domain stability mediates apolipoprotein E aggregation into neurotoxic fibrils.",
+      "findings": [
+        {
+          "finding_description": "At physiological salt and pH in vitro, native tetramers of ApoE form soluble ThT- and Congo-red-binding protofilament-like neurotoxic aggregates at isoform-dependent rates ordered ApoE4 > ApoE3 > ApoE2, controlled by N-terminal domain stability.",
+          "finding_quote": "The aggregates formed at substantially different rates (apoE4>apoE3>apoE2) and were significantly more toxic to cultured neuronal cells than the tetramer.",
+          "finding_summary": "(lipid-free ApoE2 < ApoE3 < ApoE4) -> (faster formation of protofilament-like neurotoxic ApoE4 aggregates driven by lower N-terminal domain stability)",
+          "finding_relevance": 0.75,
+          "experimental_system": "Purified human ApoE2, ApoE3, and ApoE4 in vitro aggregation assays at physiological salt and pH plus neuronal toxicity assay (abstract-only access).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 4,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "31641056",
+      "doi": "10.1523/jneurosci.1400-19.2019",
+      "source_type": "PubMed published",
+      "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+      "findings": [
+        {
+          "finding_description": "Human CSF from APOE4/4 carriers exhibits a greater percentage of aggregated ApoE protein than CSF from APOE3/3 carriers, and ApoE4-TR mouse hippocampus develops ApoE aggregation that is reduced by enhancing ABCA1-mediated lipidation.",
+          "finding_quote": "Human CSF from APOE ε4/ε4 carriers showed a lower ability to induce ABCA1-mediated cholesterol efflux activity and greater percentage of aggregated ApoE protein compared with CSF from APOE ε3/ε3 carriers.",
+          "finding_summary": "(human APOE3/3 -> APOE4/4 CSF & APOE4-TR hippocampus) -> (higher percentage of aggregated ApoE4 protein; rescued by enhancing ABCA1 lipidation)",
+          "finding_relevance": 0.76,
+          "experimental_system": "Human CSF from APOE4/4 versus APOE3/3 carriers and male APOE4-TR mouse hippocampus (abstract-only access; extracellular CSF / hippocampal lysates rather than isolated endo-lysosomes).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 2,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    }
+  ]
+}

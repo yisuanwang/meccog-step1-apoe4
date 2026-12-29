@@ -1,0 +1,358 @@
+{
+  "hypothesis_id": "H5",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 disruption of lipid metabolism, compared with APOE3, results in impaired late endosome/lysosome function.",
+  "papers": [
+    {
+      "pmid": "37777962",
+      "doi": "10.1016/j.celrep.2023.113183",
+      "source_type": "PubMed published",
+      "title": "ApoE4-dependent lysosomal cholesterol accumulation impairs mitochondrial homeostasis and oxidative phosphorylation in human astrocytes.",
+      "findings": [
+        {
+          "finding_description": "In isogenic human iPSC-derived APOE4 versus APOE3 astrocytes, ApoE4-induced lysosomal cholesterol accumulation impairs lysosome-dependent autophagy/mitophagy of damaged mitochondria and mitochondrial respiration; acute cholesterol depletion restores autophagic activity and extended treatment rescues oxidative phosphorylation.",
+          "finding_quote": "Ultrastructural and autophagy flux analyses show that ApoE4-induced cholesterol accumulation impairs lysosome-dependent removal of damaged mitochondria. Acute treatment with cholesterol-depleting agents restores autophagic activity, mitochondrial dynamics, and associated proteomes, and extended treatment rescues mitochondrial respiration in ApoE4 astrocytes.",
+          "finding_summary": "(isogenic human iPSC astrocytes APOE3 -> APOE4) -> (lysosomal cholesterol accumulation -> impaired lysosome-dependent mitophagy & OXPHOS; rescued by cholesterol depletion)",
+          "finding_relevance": 0.98,
+          "experimental_system": "Isogenic human iPSC-derived APOE4 versus APOE3 astrocytes (official H5 seed paper; abstract-only access via open APIs).",
+          "data_location": "Abstract (full text unavailable via open API)",
+          "effect_size": "N/A",
+          "effect_size_provenance": "full_text_unavailable",
+          "p_value": "N/A",
+          "p_value_provenance": "full_text_unavailable",
+          "sample_size": "N/A",
+          "sample_size_provenance": "full_text_unavailable",
+          "directness_class": 1,
+          "directness_strength": "1 very strong"
+        }
+      ]
+    },
+    {
+      "pmid": "42636814",
+      "doi": "10.1016/j.stem.2026.08.001",
+      "source_type": "PubMed published",
+      "title": "Cholesterol dysregulation in APOE4 astrocytes promotes α-synuclein pathology in miBrains.",
+      "findings": [
+        {
+          "finding_description": "Across two independent isogenic donor pairs of non-AD human iPSC-derived astrocytes, APOE4/4 astrocytes show significantly reduced lysosomal proteolytic activity (DQ-BSA cleavage: Donor #1 p=0.0032, Donor #2 p<0.0001; persisting after dextran normalization p=0.0098) and reduced LAMP1 immunoreactivity compared with APOE3/3 astrocytes.",
+          "finding_quote": "APOE4/4 astrocytes showed significantly reduced lysosomal DQ-BSA signal compared to isogenic control APOE3/3 astrocytes across two isogenic donor pairs (Donor #1: p= 0.0032; Donor #2: p < 0.0001, Figure 4d), indicating decreased lysosomal proteolytic activity.",
+          "finding_summary": "(isogenic human iPSC astrocytes APOE3/3 -> APOE4/4) -> (significantly reduced lysosomal DQ-BSA proteolytic capacity & LAMP1 across 2 donor pairs)",
+          "finding_relevance": 0.96,
+          "experimental_system": "Two independent isogenic CRISPR-edited human iPSC-derived astrocyte donor pairs (APOE4/4 vs APOE3/3); DQ-BSA flow cytometry, dextran-normalized proteolysis, and LAMP1 immunostaining.",
+          "data_location": "Fig 4d, Fig S4d-e",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "0.0032",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 1,
+          "directness_strength": "1 very strong"
+        },
+        {
+          "finding_description": "Direct causal rescue in human isogenic astrocytes: APOE4/4 astrocytes accumulate significantly more BODIPY-cholesterol (Donor #1 p=0.001, Donor #2 p=0.002) and Filipin free cholesterol than APOE3/3 astrocytes, and cholesterol depletion with 2HβCD (p=0.0002) or MβCD (p=0.019) significantly restores lysosomal DQ-BSA proteolytic activity.",
+          "finding_quote": "Treatment with 2-hydroxypropyl-β-cyclodextrin (2HβCD) and methyl-β-cyclodextrin (MβCD) significantly increased lysosomal proteolysis (2HβCD: p = 0.0002; MβCD: p = 0.019) (Figure 5b), whereas the other interventions had neutral or negative effects on APOE4/4 lysosomal proteolytic activity (Figure 5b).",
+          "finding_summary": "(APOE4/4 human iPSC astrocytes + 2HβCD or MβCD cholesterol depletion) -> (lowered intracellular cholesterol/lipids & rescued lysosomal DQ-BSA proteolytic activity)",
+          "finding_relevance": 0.98,
+          "experimental_system": "Isogenic human iPSC-derived APOE4/4 versus APOE3/3 astrocytes treated with cholesterol-depleting cyclodextrins 2HβCD or MβCD (BODIPY-cholesterol Fig 5a n=3; DQ-BSA rescue Fig 5b n=4; BODIPY 493/503 Fig 5c n=6; 2-way ANOVA).",
+          "data_location": "Fig 5a-c",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "0.0002",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "4",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 1,
+          "directness_strength": "1 very strong"
+        }
+      ]
+    },
+    {
+      "pmid": "35750033",
+      "doi": "10.1016/j.cell.2022.05.017",
+      "source_type": "PubMed published",
+      "title": "Cholesterol and matrisome pathways dysregulated in astrocytes and microglia.",
+      "findings": [
+        {
+          "finding_description": "In isogenic human iPSC-derived astrocytes, APOE4 increases total free cholesterol by 20% (GC-MS), causes a 3-fold increase in lysosomal free cholesterol sequestration (Filipin + TRITC-Dextran colocalization, p<0.001), and lowers SMPD1, NPC1, NPC2, and LAMP1/2 expression, decoupling ER cholesterol sensing from lysosomal cholesterol export.",
+          "finding_quote": "Filipin and TRITC-Dextran co-localization (yellow puncta), a measure of lysosomal cholesterol (Majumdar et al., 2007), was significantly increased (3-fold, p<0.001) in APOE4 compared to APOE3 astrocytes, indicating that intracellular free cholesterol accumulates in lysosomes (Figure 6H).",
+          "finding_summary": "(isogenic human iPSC astrocytes APOE3 -> APOE4) -> (+20% free cholesterol, 3x lysosomal cholesterol sequestration, reduced NPC1/NPC2/SMPD1/LAMP1/2)",
+          "finding_relevance": 0.95,
+          "experimental_system": "Isogenic human iPSC-derived APOE4 versus APOE3 astrocytes (n=6 lines for GC-MS Fig 6A and Filipin Fig 6B-C) and microglia; Filipin/TRITC-Dextran lysosomal colocalization (Fig 6H) and lysosomal export marker profiling (Fig S6D-F).",
+          "data_location": "Fig 6A-C, Fig 6H, Fig S6D-F",
+          "effect_size": "3x",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "<0.001",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "6",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 1,
+          "directness_strength": "1 very strong"
+        }
+      ]
+    },
+    {
+      "pmid": "34919811",
+      "doi": "10.1016/j.stemcr.2021.11.007",
+      "source_type": "PubMed published",
+      "title": "APOE2, E3, and E4 differentially modulate cellular homeostasis, cholesterol metabolism, and inflammatory response in isogenic iPSC-derived astrocytes.",
+      "findings": [
+        {
+          "finding_description": "In isogenic human iPSC-derived astrocytes, despite lower total and secreted cholesterol in APOE4 versus APOE3 (E2=E3>E4=KO), non-membrane-bound cholesterol is increased in APOE4 (E4>E3=E2=KO) with highest lysosomal Filipin/Dextran colocalization in APOE4 and reduced LAMP2 protein on Western blot (E3>E2=E4=KO).",
+          "finding_quote": "We found that non-membrane-bound cholesterol was increased in APOE4 iAstrocytes (E4 > E3 = E2 = KO) (Figure 3F). Further colocalization of Filipin III with Dextran-Alexa 555 was highest in APOE4 iAstrocytes, indicating higher cholesterol levels in lysosomes of APOE4 iAstrocytes (E4 > E2) (Figure 3G).",
+          "finding_summary": "(isogenic human iPSC astrocytes APOE3 -> APOE4) -> (lower total/secreted cholesterol yet increased non-membrane-bound & lysosomal cholesterol + lower LAMP2 protein)",
+          "finding_relevance": 0.90,
+          "experimental_system": "Isogenic EBiSC human iPSC-derived astrocytes (APOE2, APOE3, APOE4, APOE-KO; n=3 independent experiments, one-way ANOVA with Tukey post hoc); HPTLC, Filipin III + Dextran-Alexa 555, and LAMP2 Western blot.",
+          "data_location": "Fig 3D, Fig 3F-G, Fig 4D-E",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "<0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 1,
+          "directness_strength": "2 strong"
+        },
+        {
+          "finding_description": "CONTRADICTING / NULL E4-vs-E3 DIFFERENCE IN BULK LYSOSOMAL ACTIVITY: in the same isogenic human iPSC astrocytes, bulk lysosomal activity does not differ significantly between APOE4 and APOE3 (KO=E2>E3=E4), nor does RAB5 or LAMP2 immunofluorescence area.",
+          "finding_quote": "Lysosomal activity in APOE3 and APOE4 was significantly lower than in APOE2 and APOE-KO cells (KO = E2 > E3 = E4) (Figure 4F).",
+          "finding_summary": "(isogenic human iPSC astrocytes APOE3 vs APOE4) -> (NO significant difference in bulk lysosomal activity between APOE4 and APOE3; both lower than E2/KO) [CONTRADICTS H5]",
+          "finding_relevance": 0.90,
+          "experimental_system": "Isogenic EBiSC human iPSC-derived astrocytes (APOE2, APOE3, APOE4, APOE-KO; n=3 independent experiments, one-way ANOVA with Tukey post hoc) assayed for lysosomal activity.",
+          "data_location": "Fig 4B-C, Fig 4F",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "<0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "3",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 1,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "39532095",
+      "doi": "10.1016/j.cell.2024.10.027",
+      "source_type": "PubMed published",
+      "title": "Decreased lipidated ApoE-receptor interactions confer protection against pathogenicity of ApoE and its lipid cargoes in lysosomes.",
+      "findings": [
+        {
+          "finding_description": "In non-AD human iPSC-derived neurons (iNeurons), uptake of PUFA-cholesteryl-ester lipidated CE(20:4)-lipApoE4 causes greater perikaryal LAMP1-positive lysosomal lipofuscin accumulation and 4-HNE lipid peroxidation than CE(20:4)-lipApoE3 (ApoE4 > ApoE3 > ApoE2), which is abolished by replacing CE(20:4) with non-peroxidizable CE(18:1) or antioxidant Vitamin E.",
+          "finding_quote": "Perikaryal immunoreactivities for 4-hydroxynonenal (4-HNE), a major peroxidation product of ω−6 fatty acids like arachidonic acid (20:4), also followed the order ApoE4 > ApoE3 > ApoE2 (Figure 5D–E), supporting the role of lipid peroxidation in lipofuscin biogenesis.",
+          "finding_summary": "(CE(20:4)-lipApoE3 -> CE(20:4)-lipApoE4 in human iNeurons) -> (greater LAMP1+ lysosomal lipofuscin & 4-HNE peroxidation; abolished by CE(18:1) or Vitamin E)",
+          "finding_relevance": 0.92,
+          "experimental_system": "Human NGN2 iPSC-derived neurons (7-21 d) and H4 neuroglioma cells treated with CE(20:4)/POPC-lipidated human ApoE4, ApoE3, or ApoE2 (with CE(18:1), Vitamin E, and Lalistat-2 mechanistic controls).",
+          "data_location": "Fig 5A-E, Fig 5J-N",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 1,
+          "directness_strength": "2 strong"
+        },
+        {
+          "finding_description": "Lipid-driven lipofuscin induction by CE(20:4)-lipApoE3/E4 produces a modest but significant reduction in lysosomal cathepsin activity (6QC probe), prominent LAMP1+ lysosomal clustering in H4 cells, and ApoE4 > ApoE3 endolysosomal accumulation of preformed tau fibrils in human iNeurons (abolished with CE(18:1)-lipApoE4).",
+          "finding_quote": "Cathepsin activity measured by the 6QC probe40 showed a modest but significant reduction with CE(20:4)-lipApoE3 or CE(20:4)-lipApoE4 treatment compared to other treatments that minimally induced lipofuscin (Figure S6G–H).",
+          "finding_summary": "(PUFA-CE-lipApoE3/E4 lipofuscin) -> (reduced lysosomal cathepsin activity, LAMP1+ lysosomal clustering & ApoE4 > ApoE3 endolysosomal tau-fibril buildup)",
+          "finding_relevance": 0.86,
+          "experimental_system": "Human H4 neuroglioma cells (6QC cathepsin activity and LAMP1 clustering, Fig S6G-K) and human iNeurons exposed to pHrodo-tau fibrils after CE(20:4)- vs CE(18:1)-lipApoE pretreatment (Fig 6H-M).",
+          "data_location": "Fig S6G-K, Fig 6H-M",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 2,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "39901180",
+      "doi": "10.1186/s13024-025-00802-7",
+      "source_type": "PubMed published",
+      "title": "Cellular senescence induced by cholesterol accumulation is mediated by lysosomal ABCA1 in APOE4 and AD.",
+      "findings": [
+        {
+          "finding_description": "Oxysterol/cholesterol accumulation in APOE4-TR mice drives caveolin-1 upregulation and lysosomal ABCA1 trapping with mTORC1 activation; in vivo cholesterol depletion with HPCD (n=10/group) reduces brain oxysterols, lowers lysosomal ABCA1 trapping, and restores soluble membrane levels of EEA1, Rab9, and LAMP1.",
+          "finding_quote": "Further analysis revealed that HPCD treatment led to more soluble and less aggregated levels of key endolysosomal markers, including EEA1 (early endosomes), Rab9 (late endosomes), and LAMP1 (lysosomes), in the membrane fraction, an indicator of restored endosome-lysosomal recycling (Fig. 5I).",
+          "finding_summary": "(APOE4-TR mice + HPCD oxysterol/cholesterol depletion) -> (lower lysosomal ABCA1 trapping & restored soluble EEA1/Rab9/LAMP1 endolysosomal markers)",
+          "finding_relevance": 0.86,
+          "experimental_system": "APOE4-TR mice treated 2 months with HPCD versus PBS (n=10 per group, 5 females and 5 males, two-tailed t-test) plus validation in human iPSC-derived astrocytes and AD postmortem brain.",
+          "data_location": "Fig 5B-I",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "<0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "10",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 2,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "32517777",
+      "doi": "10.1186/s13024-020-00382-8",
+      "source_type": "PubMed published",
+      "title": "Sex-dependent calcium hyperactivity due to lysosomal-related dysfunction in astrocytes from APOE4 versus APOE3 gene targeted replacement mice.",
+      "findings": [
+        {
+          "finding_description": "Immortalized astrocytes from human APOE4-TR versus APOE3-TR mice accumulate intracellular Filipin III cholesterol clumps (with reduced plasma membrane cholesterol) and exhibit a distinct lysosomal membrane lipidome (35 differentially abundant lipids with VIP>1, p<0.05), accompanying lysosomal alkalinization (+0.14 pH units) and lysosomal Ca2+ dysregulation.",
+          "finding_quote": "We found aberrant intracellular distribution of cholesterol in APOE4 astrocytes, which presented more cholesterol in intracellular clumps, and less in plasma membrane, than APOE3 cells (Fig. 8a).",
+          "finding_summary": "(APOE3-TR -> APOE4-TR astrocytes) -> (intracellular cholesterol clumping & distinct lysosomal membrane lipidome [35 VIP>1 lipids] paired with lysosomal pH/Ca2+ dysfunction)",
+          "finding_relevance": 0.84,
+          "experimental_system": "Immortalized astrocytes from human APOE4-TR versus APOE3-TR mice; Filipin III staining (N=2), untargeted LC-MS lipidomics of isolated lysosomal membranes (PLS-DA Q2=0.616, R2Y=0.986, ANOVA Tukey p<0.05), and LysoSensor pH / Ca2+ imaging.",
+          "data_location": "Fig 8a-e, Fig 4g",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "<0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "2",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 2,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "40675218",
+      "doi": "10.1016/j.jbc.2025.110479",
+      "source_type": "PubMed published",
+      "title": "Neuronal endolysosomal alterations induced by Apolipoprotein E4 emerge over time in primary neurons.",
+      "findings": [
+        {
+          "finding_description": "Maturation-dependent emergence (null at 18 DIV, impaired at 25-26 DIV): younger mature (18 DIV) APOE4 and APOE3 primary mouse neurons traffic and degrade endocytosed EGF-rhodamine equally, whereas by 25-26 DIV APOE4 neurons develop a 21.9% reduction in lysosomal DQ-BSA degradation (p=0.0495) and 20% fewer active DQ-BSA degradative vesicles (p=0.0195).",
+          "finding_quote": "Although we did not detect significant differences in LAMP1+ vesicle number and size (Fig. 4, A–E) or trafficking of EGF to the cell body (Fig. S3W) between the ApoE isoforms at 25 to 26 DIV, remarkably the degradation of DQ BSA after 8 h was reduced with ApoE4, consistent with a significant reduction in DQ BSA integrated intensity in the cell bodies compared to ApoE3 (Fig. 4, F and G, 21.9%, p = 0.0495).",
+          "finding_summary": "(APOE3 -> APOE4 primary neurons) -> (equal endosomal trafficking at 18 DIV, then 21.9% lower lysosomal DQ-BSA degradation & 20% fewer active degradative vesicles at 25-26 DIV)",
+          "finding_relevance": 0.84,
+          "experimental_system": "Primary mouse cortical neurons from human APOE3-KI, APOE4-KI, and Apoe-KO embryos evaluated at 18 DIV (EGF-rhodamine, Fig 2B-C) and 25-26 DIV (DQ-BSA degradation, Fig 4F-H, N=4 embryos).",
+          "data_location": "Fig 2B-C, Fig 4F-H",
+          "effect_size": "21.9%",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "0.0495",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "4",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 2,
+          "directness_strength": "2 strong"
+        },
+        {
+          "finding_description": "Following 3-day exogenous cholesterol supplementation (12.5 ug/mL at 22-25 DIV), APOE4 primary neurons accumulate 80.8% more Filipin-stained cholesterol puncta within LAMP1+ late endosomes/lysosomes than APOE3 neurons (p=0.0006, N=7-8 embryos).",
+          "finding_quote": "Fig. J compares the differences between the group when there is an accumulation outcome (an average of four accumulated filipin puncta and higher per N). 6 to 10 fields of view per N, N (embryo) = 7 to 8, one-way ANOVA (I) p = 0.207, one-way ANOVA (J) p = 0.0005, post hoc Tukey’s E3 versus E4 p = 0.0006 (80.8% mean difference), KO versus E4 p = 0.0022 (59.3% mean difference).",
+          "finding_summary": "(APOE3 -> APOE4 primary neurons + 3 d cholesterol load) -> (80.8% more accumulated Filipin cholesterol puncta inside LAMP1+ late endosomes/lysosomes)",
+          "finding_relevance": 0.86,
+          "experimental_system": "Primary mouse cortical neurons from human APOE3-KI, APOE4-KI, and Apoe-KO embryos (22-25 DIV) supplemented 3 d with 12.5 ug/mL BSA-conjugated cholesterol (N=7-8 embryos, 6-10 FOV/N, one-way ANOVA + Tukey).",
+          "data_location": "Fig 6F, Fig 6I-J",
+          "effect_size": "80.8%",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "0.0006",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "7-8",
+          "sample_size_provenance": "printed_in_text",
+          "directness_class": 2,
+          "directness_strength": "2 strong"
+        }
+      ]
+    },
+    {
+      "pmid": "41103078",
+      "doi": "10.1080/15548627.2025.2576613",
+      "source_type": "PubMed published",
+      "title": "Lysosomal proteomics reveals mechanisms of neuronal APOE4-associated lysosomal dysfunction.",
+      "findings": [
+        {
+          "finding_description": "Alternative non-lipid mechanism contributing to APOE4 lysosomal dysfunction: LysoIP proteomics in HsAPOE4 versus HsAPOE3 Neuro-2a neuronal cells shows that APOE4 lysosomal alkalinization, impaired cathepsin B proteolysis (MR-CTSB), and defective mitophagy are driven by lysosomal TMED5 protein overflow and reversed by acute TMED5 knockdown.",
+          "finding_quote": "We confirmed by lysosomal Oregon-green pH measurements that knockdown of TMED5 significantly enhanced lysosomal acidification in HsAPOE4 Neuro-2a cells, while not impacting the lysosomal density (Figure 5C–E). We subsequently continued to assess how this influence on lysosomal acidification affected lysosomal processing. We found that TMED5 removal significantly enhanced lysosomal proteolysis of the MR-CTSB indicator in HsAPOE4 cells (Figure 5F,G).",
+          "finding_summary": "(HsAPOE4 Neuro-2a neuronal cells) -> (lysosomal alkalinization, impaired proteolysis & mitophagy driven by TMED5 overflow & rescued by TMED5 knockdown; non-lipid mechanism)",
+          "finding_relevance": 0.78,
+          "experimental_system": "Mouse Neuro-2a neuronal cells expressing human APOE4 versus APOE3 under endogenous genomic flanking regions; LysoIP proteomics, Oregon-green pH, MR-CTSB proteolysis, mtKeima mitophagy, and TMED5 siRNA/overexpression.",
+          "data_location": "Fig 1A-B, Fig 5A-M",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "36358540",
+      "doi": "10.3390/antiox11112168",
+      "source_type": "PubMed published",
+      "title": "ApoE3 vs. ApoE4 Astrocytes: A Detailed Analysis Provides New Insights into Differences in Cholesterol Homeostasis.",
+      "findings": [
+        {
+          "finding_description": "Nuancing/contradicting total cholesterol elevation across astrocyte models: GC-MS profiling of immortalized APOE4-TR versus APOE3-TR mouse astrocytes reveals 14% lower total cholesterol (p<0.05), 32% lower desmosterol (p<0.01), and lower HMGCR/DHCR24 expression despite elevated lanosterol (+54%) and lathosterol (+142%).",
+          "finding_quote": "Overall, total cholesterol levels are slightly but significantly reduced (−14%; p < 0.05) (Figure 3B). Moreover, we analysed the gene expression levels of two key enzymes involved in cholesterol synthesis, 3-hydroxy-3-methylglutaryl-CoA reductase (HMGCR) and 24-dehydrocholesterol reductase (DHCR24). As shown in Figure 3C, HMGCR (p < 0.05) and DHCR24 (p < 0.01) expression levels are significantly reduced in ApoE4 astrocytes.",
+          "finding_summary": "(APOE3-TR -> APOE4-TR immortalized astrocytes) -> (14% LOWER total cholesterol & lower HMGCR/DHCR24; contrasts with elevated cholesterol synthesis in human iPSC astrocytes)",
+          "finding_relevance": 0.74,
+          "experimental_system": "Immortalized mouse astrocytes expressing human APOE4 versus APOE3 (Holtzman lines); GC-MS sterol profiling and RT-qPCR (direct lysosomal function not assayed).",
+          "data_location": "Fig 3B-C",
+          "effect_size": "14%",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "<0.05",
+          "p_value_provenance": "printed_in_text",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "33406436",
+      "doi": "10.1016/j.celrep.2020.108572",
+      "source_type": "PubMed published",
+      "title": "ApoE4 Impairs Neuron-Astrocyte Coupling of Fatty Acid Metabolism.",
+      "findings": [
+        {
+          "finding_description": "Primary mouse APOE4 astrocytes accumulate substantially more lipid droplets and saturated fatty acids than APOE3 astrocytes due to impaired fatty-acid degradation/beta-oxidation rather than upregulated lipogenesis.",
+          "finding_quote": "Interestingly, when cultured alone, E4 astrocytes accumulated substantially more lipids in LDs than E3 astrocytes (Figures 6A–6C and S5A), which is consistent with previous findings in immortalized astrocytes (Farmer et al., 2019) and opposite to the effect of E4 in neurons (Figures 1A–1D).",
+          "finding_summary": "(primary mouse astrocytes APOE3 -> APOE4) -> (excess lipid droplet & saturated FA accumulation from impaired FA degradation; late endosome/lysosome function not directly measured)",
+          "finding_relevance": 0.70,
+          "experimental_system": "Primary cortical astrocytes and neurons from human APOE3-KI versus APOE4-KI mice (lipid droplet imaging, FA mass spectrometry, and Seahorse palmitate oxidation).",
+          "data_location": "Fig 6A-F, Fig 4G, Fig S5A",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    },
+    {
+      "pmid": "35931030",
+      "doi": "10.1016/j.stem.2022.07.005",
+      "source_type": "PubMed published",
+      "title": "Lipid accumulation induced by APOE4 impairs microglial surveillance of neuronal-network activity.",
+      "findings": [
+        {
+          "finding_description": "In isogenic human iPSC-derived microglia (iMGLs), APOE4 downregulates lipid catabolic genes, OXPHOS genes, and fatty-acid transporter CD36 while driving intracellular lipid accumulation compared with APOE3 iMGLs.",
+          "finding_quote": "Concurrent with downregulation of genes related to OXPHOS, we also observe a dramatic decrease in DEGs related to lipid catabolic processes in APOE4 iMGLs in relation to APOE3 (Figure 3G).",
+          "finding_summary": "(isogenic human iPSC microglia APOE3 -> APOE4) -> (downregulated lipid catabolism & OXPHOS genes with intracellular lipid accumulation; direct lysosomal assay not primary readout)",
+          "finding_relevance": 0.72,
+          "experimental_system": "Isogenic human iPSC-derived microglia-like cells (APOE4 vs APOE3 iMGLs); RNA-seq, C12-BODIPY fatty-acid uptake, and lipid accumulation assays.",
+          "data_location": "Fig 3F-I, Fig S3G-H",
+          "effect_size": "qualitative",
+          "effect_size_provenance": "printed_in_text",
+          "p_value": "N/A",
+          "p_value_provenance": "not_found_in_source",
+          "sample_size": "N/A",
+          "sample_size_provenance": "not_found_in_source",
+          "directness_class": 3,
+          "directness_strength": "3 moderate"
+        }
+      ]
+    }
+  ]
+}

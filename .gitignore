@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+# Exclude raw downloaded JATS XML / full-text caches (reproducible via src/fetch_literature.py)
+data/papers/
+data/candidates_*.json

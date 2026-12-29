@@ -1,0 +1,299 @@
+{
+  "timestamp_utc": "2026-12-29T19:25:38Z",
+  "hypotheses": {
+    "H1": {
+      "seed_pmid": "29946028",
+      "queries": [
+        {
+          "name": "H1_Q1_strict_endosome_pH",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"endosomal pH\" OR \"endosome pH\" OR \"early endosome pH\" OR \"endosomal acidification\" OR \"hyperacidification\")) AND SRC:MED",
+          "hitCount": 41,
+          "returned": 40,
+          "kept_primary": 21
+        },
+        {
+          "name": "H1_Q1_strict_endosome_pH_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"endosomal pH\" OR \"endosome pH\" OR \"early endosome pH\" OR \"endosomal acidification\" OR \"hyperacidification\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 30,
+          "returned": 30,
+          "kept_primary": 12
+        },
+        {
+          "name": "H1_Q2_NHE6_NHE9_VATPase",
+          "query": "((APOE4 OR \"ApoE4\") AND (NHE6 OR SLC9A6 OR NHE9 OR SLC9A9 OR \"V-ATPase\") AND (endosome OR endosomal OR lysosome OR lysosomal OR pH OR acidification)) AND SRC:MED",
+          "hitCount": 196,
+          "returned": 40,
+          "kept_primary": 11
+        },
+        {
+          "name": "H1_Q2_NHE6_NHE9_VATPase_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (NHE6 OR SLC9A6 OR NHE9 OR SLC9A9 OR \"V-ATPase\") AND (endosome OR endosomal OR lysosome OR lysosomal OR pH OR acidification)) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 147,
+          "returned": 40,
+          "kept_primary": 14
+        },
+        {
+          "name": "H1_Q3_lysosomal_endolysosomal_pH",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"lysosomal pH\" OR \"endolysosomal pH\" OR \"endo-lysosomal pH\" OR \"vesicular pH\" OR \"LysoSensor\" OR \"pHrodo\" OR \"Oregon Green\")) AND SRC:MED",
+          "hitCount": 99,
+          "returned": 40,
+          "kept_primary": 24
+        },
+        {
+          "name": "H1_Q3_lysosomal_endolysosomal_pH_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"lysosomal pH\" OR \"endolysosomal pH\" OR \"endo-lysosomal pH\" OR \"vesicular pH\" OR \"LysoSensor\" OR \"pHrodo\" OR \"Oregon Green\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 71,
+          "returned": 40,
+          "kept_primary": 22
+        },
+        {
+          "name": "H1_Q4_narrow_human_astrocyte_endosome_pH",
+          "query": "((\"APOE4\") AND (\"human astrocytes\") AND (\"early endosome pH\")) AND SRC:MED",
+          "hitCount": 0,
+          "returned": 0,
+          "kept_primary": 0
+        },
+        {
+          "name": "H1_Q4_narrow_human_astrocyte_endosome_pH_OA",
+          "query": "((\"APOE4\") AND (\"human astrocytes\") AND (\"early endosome pH\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 0,
+          "returned": 0,
+          "kept_primary": 0
+        },
+        {
+          "name": "H1_snowball_seed_29946028",
+          "citations_found": 57,
+          "references_found": 60,
+          "primary_candidates_added": 59
+        }
+      ],
+      "total_unique_primary_candidates": 117,
+      "fetched_top_k": 20,
+      "full_text_retrieved": 15
+    },
+    "H2": {
+      "seed_pmid": "31641056",
+      "queries": [
+        {
+          "name": "H2_Q1_ARF6_APOE4",
+          "query": "((APOE4 OR \"ApoE4\") AND (\"ARF6\" OR \"Arf6\" OR \"ADP-ribosylation factor 6\")) AND SRC:MED",
+          "hitCount": 58,
+          "returned": 40,
+          "kept_primary": 12
+        },
+        {
+          "name": "H2_Q1_ARF6_APOE4_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (\"ARF6\" OR \"Arf6\" OR \"ADP-ribosylation factor 6\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 43,
+          "returned": 40,
+          "kept_primary": 13
+        },
+        {
+          "name": "H2_Q2_ABCA1_trafficking_recycling",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (ABCA1 OR \"recycling endosome\" OR \"receptor recycling\" OR Rab11) AND (endosome OR endosomal OR trafficking OR recycling)) AND SRC:MED",
+          "hitCount": 442,
+          "returned": 40,
+          "kept_primary": 5
+        },
+        {
+          "name": "H2_Q2_ABCA1_trafficking_recycling_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (ABCA1 OR \"recycling endosome\" OR \"receptor recycling\" OR Rab11) AND (endosome OR endosomal OR trafficking OR recycling)) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 303,
+          "returned": 40,
+          "kept_primary": 5
+        },
+        {
+          "name": "H2_Q3_ARF6_astrocyte_strict",
+          "query": "((APOE4 OR \"ApoE4\") AND (ARF6 OR Arf6) AND (astrocyte OR astrocytes OR neuron OR microglia)) AND SRC:MED",
+          "hitCount": 47,
+          "returned": 40,
+          "kept_primary": 13
+        },
+        {
+          "name": "H2_Q3_ARF6_astrocyte_strict_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (ARF6 OR Arf6) AND (astrocyte OR astrocytes OR neuron OR microglia)) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 36,
+          "returned": 36,
+          "kept_primary": 12
+        },
+        {
+          "name": "H2_snowball_seed_31641056",
+          "citations_found": 50,
+          "references_found": 40,
+          "primary_candidates_added": 53
+        }
+      ],
+      "total_unique_primary_candidates": 78,
+      "fetched_top_k": 20,
+      "full_text_retrieved": 10
+    },
+    "H3": {
+      "seed_pmid": "39419029",
+      "queries": [
+        {
+          "name": "H3_Q1_APOE4_aggregation_endolysosome",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"aggregation\" OR \"aggregates\" OR \"fibrils\" OR \"oligomers\" OR \"self-association\") AND (endosome OR endosomal OR lysosome OR lysosomal OR endolysosome OR \"endo-lysosome\" OR endolysosomal OR \"acidic pH\")) AND SRC:MED",
+          "hitCount": 1131,
+          "returned": 40,
+          "kept_primary": 5
+        },
+        {
+          "name": "H3_Q1_APOE4_aggregation_endolysosome_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"aggregation\" OR \"aggregates\" OR \"fibrils\" OR \"oligomers\" OR \"self-association\") AND (endosome OR endosomal OR lysosome OR lysosomal OR endolysosome OR \"endo-lysosome\" OR endolysosomal OR \"acidic pH\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 847,
+          "returned": 40,
+          "kept_primary": 3
+        },
+        {
+          "name": "H3_Q2_ApoE_aggregation_phrase",
+          "query": "((\"ApoE4 aggregation\" OR \"APOE4 aggregation\" OR \"ApoE aggregation\" OR \"apolipoprotein E aggregation\" OR \"ApoE fibrils\" OR \"ApoE4 fibrils\")) AND SRC:MED",
+          "hitCount": 77,
+          "returned": 40,
+          "kept_primary": 23
+        },
+        {
+          "name": "H3_Q2_ApoE_aggregation_phrase_OA",
+          "query": "((\"ApoE4 aggregation\" OR \"APOE4 aggregation\" OR \"ApoE aggregation\" OR \"apolipoprotein E aggregation\" OR \"ApoE fibrils\" OR \"ApoE4 fibrils\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 44,
+          "returned": 40,
+          "kept_primary": 20
+        },
+        {
+          "name": "H3_Q3_APOE4_misfolding_acidic_pH",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"molten globule\" OR \"low pH\" OR \"acidic pH\" OR \"self-aggregation\" OR \"fibrillization\")) AND SRC:MED",
+          "hitCount": 450,
+          "returned": 40,
+          "kept_primary": 7
+        },
+        {
+          "name": "H3_Q3_APOE4_misfolding_acidic_pH_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"molten globule\" OR \"low pH\" OR \"acidic pH\" OR \"self-aggregation\" OR \"fibrillization\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 290,
+          "returned": 40,
+          "kept_primary": 10
+        },
+        {
+          "name": "H3_snowball_seed_39419029",
+          "citations_found": 56,
+          "references_found": 60,
+          "primary_candidates_added": 36
+        }
+      ],
+      "total_unique_primary_candidates": 86,
+      "fetched_top_k": 20,
+      "full_text_retrieved": 14
+    },
+    "H4": {
+      "seed_pmid": "30375977",
+      "queries": [
+        {
+          "name": "H4_Q1_ApoER2_Reelin_IR_recycling",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (Apoer2 OR ApoER2 OR LRP8 OR VLDLR OR LDLR OR LRP1 OR \"insulin receptor\") AND (\"recycling\" OR \"trapped\" OR \"trapping\" OR \"sequestered\" OR \"sequestration\")) AND SRC:MED",
+          "hitCount": 528,
+          "returned": 40,
+          "kept_primary": 7
+        },
+        {
+          "name": "H4_Q1_ApoER2_Reelin_IR_recycling_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (Apoer2 OR ApoER2 OR LRP8 OR VLDLR OR LDLR OR LRP1 OR \"insulin receptor\") AND (\"recycling\" OR \"trapped\" OR \"trapping\" OR \"sequestered\" OR \"sequestration\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 352,
+          "returned": 40,
+          "kept_primary": 5
+        },
+        {
+          "name": "H4_Q2_recycling_block_isoelectric",
+          "query": "((APOE4 OR \"ApoE4\") AND (\"recycling block\" OR \"impaired recycling\" OR \"receptor recycling\" OR \"isoelectric point\" OR \"Reelin resistance\")) AND SRC:MED",
+          "hitCount": 210,
+          "returned": 40,
+          "kept_primary": 13
+        },
+        {
+          "name": "H4_Q2_recycling_block_isoelectric_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (\"recycling block\" OR \"impaired recycling\" OR \"receptor recycling\" OR \"isoelectric point\" OR \"Reelin resistance\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 146,
+          "returned": 40,
+          "kept_primary": 11
+        },
+        {
+          "name": "H4_Q3_ApoE4_binding_affinity_endosome",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"binding affinity\" OR \"dissociation\" OR \"binds more tightly\" OR \"co-aggregation\") AND (endosome OR endosomal OR recycling OR ApoER2 OR LRP1 OR LDLR)) AND SRC:MED",
+          "hitCount": 546,
+          "returned": 40,
+          "kept_primary": 12
+        },
+        {
+          "name": "H4_Q3_ApoE4_binding_affinity_endosome_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (\"binding affinity\" OR \"dissociation\" OR \"binds more tightly\" OR \"co-aggregation\") AND (endosome OR endosomal OR recycling OR ApoER2 OR LRP1 OR LDLR)) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 384,
+          "returned": 40,
+          "kept_primary": 8
+        },
+        {
+          "name": "H4_snowball_seed_30375977",
+          "citations_found": 51,
+          "references_found": 60,
+          "primary_candidates_added": 56
+        }
+      ],
+      "total_unique_primary_candidates": 91,
+      "fetched_top_k": 20,
+      "full_text_retrieved": 11
+    },
+    "H5": {
+      "seed_pmid": "37777962",
+      "queries": [
+        {
+          "name": "H5_Q1_lipid_cholesterol_late_endosome_lysosome",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (cholesterol OR \"lipid droplet\" OR \"lipid droplets\" OR \"lipid metabolism\" OR sphingolipid OR ceramide OR \"bis(monoacylglycero)phosphate\") AND (\"late endosome\" OR \"late endosomal\" OR \"lysosomal dysfunction\" OR \"lysosomal function\" OR \"lysosomal cholesterol\" OR \"endolysosomal\")) AND SRC:MED",
+          "hitCount": 391,
+          "returned": 40,
+          "kept_primary": 5
+        },
+        {
+          "name": "H5_Q1_lipid_cholesterol_late_endosome_lysosome_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (cholesterol OR \"lipid droplet\" OR \"lipid droplets\" OR \"lipid metabolism\" OR sphingolipid OR ceramide OR \"bis(monoacylglycero)phosphate\") AND (\"late endosome\" OR \"late endosomal\" OR \"lysosomal dysfunction\" OR \"lysosomal function\" OR \"lysosomal cholesterol\" OR \"endolysosomal\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 304,
+          "returned": 40,
+          "kept_primary": 5
+        },
+        {
+          "name": "H5_Q2_lysosomal_cholesterol_astrocyte_microglia",
+          "query": "((APOE4 OR \"ApoE4\") AND (\"lysosomal cholesterol\" OR \"endolysosomal cholesterol\" OR \"cholesterol accumulation\" OR \"lipid accumulation\") AND (lysosome OR lysosomal OR endolysosomal OR \"late endosome\")) AND SRC:MED",
+          "hitCount": 612,
+          "returned": 40,
+          "kept_primary": 7
+        },
+        {
+          "name": "H5_Q2_lysosomal_cholesterol_astrocyte_microglia_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (\"lysosomal cholesterol\" OR \"endolysosomal cholesterol\" OR \"cholesterol accumulation\" OR \"lipid accumulation\") AND (lysosome OR lysosomal OR endolysosomal OR \"late endosome\")) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 492,
+          "returned": 40,
+          "kept_primary": 4
+        },
+        {
+          "name": "H5_Q3_BMP_Rab7_cathepsin_lipid_APOE4",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (lipid OR cholesterol) AND (Rab7 OR LAMP1 OR LAMP2 OR cathepsin OR TFEB OR autophagy) AND (astrocyte OR astrocytes OR microglia OR neuron OR neurons)) AND SRC:MED",
+          "hitCount": 922,
+          "returned": 40,
+          "kept_primary": 8
+        },
+        {
+          "name": "H5_Q3_BMP_Rab7_cathepsin_lipid_APOE4_OA",
+          "query": "((APOE4 OR \"ApoE4\") AND (APOE3 OR \"ApoE3\") AND (lipid OR cholesterol) AND (Rab7 OR LAMP1 OR LAMP2 OR cathepsin OR TFEB OR autophagy) AND (astrocyte OR astrocytes OR microglia OR neuron OR neurons)) AND SRC:MED AND OPEN_ACCESS:y",
+          "hitCount": 748,
+          "returned": 40,
+          "kept_primary": 4
+        },
+        {
+          "name": "H5_snowball_seed_37777962",
+          "citations_found": 55,
+          "references_found": 42,
+          "primary_candidates_added": 48
+        }
+      ],
+      "total_unique_primary_candidates": 68,
+      "fetched_top_k": 20,
+      "full_text_retrieved": 17
+    }
+  }
+}
