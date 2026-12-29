@@ -1,0 +1,40 @@
+================ VALIDATE --strict: meccog_step1_H1.xlsx ================
+
+==================================================================
+SUBMISSION VALID — no problems found.
+==================================================================
+
+Your spreadsheet passed all checks. You can submit it.
+
+================ VALIDATE --strict: meccog_step1_H2.xlsx ================
+
+==================================================================
+SUBMISSION VALID — no problems found.
+==================================================================
+
+Your spreadsheet passed all checks. You can submit it.
+
+================ VALIDATE --strict: meccog_step1_H3.xlsx ================
+
+==================================================================
+SUBMISSION VALID — no problems found.
+==================================================================
+
+Your spreadsheet passed all checks. You can submit it.
+
+================ VALIDATE --strict: meccog_step1_H4.xlsx ================
+
+==================================================================
+SUBMISSION VALID — no problems found.
+==================================================================
+
+Your spreadsheet passed all checks. You can submit it.
+
+================ VALIDATE --strict: meccog_step1_H5.xlsx ================
+
+==================================================================
+SUBMISSION VALID — no problems found.
+==================================================================
+
+Your spreadsheet passed all checks. You can submit it.
+

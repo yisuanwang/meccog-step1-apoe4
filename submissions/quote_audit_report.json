@@ -1,0 +1,77 @@
+[
+  {
+    "stats": {
+      "file": "meccog_step1_H1.xlsx",
+      "papers_checked": 11,
+      "papers_full_text": 9,
+      "papers_abstract_only": 2,
+      "findings_checked": 19,
+      "quotes_verified_exact": 19,
+      "quotes_na": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "stats": {
+      "file": "meccog_step1_H2.xlsx",
+      "papers_checked": 12,
+      "papers_full_text": 8,
+      "papers_abstract_only": 4,
+      "findings_checked": 15,
+      "quotes_verified_exact": 15,
+      "quotes_na": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "stats": {
+      "file": "meccog_step1_H3.xlsx",
+      "papers_checked": 12,
+      "papers_full_text": 8,
+      "papers_abstract_only": 4,
+      "findings_checked": 14,
+      "quotes_verified_exact": 14,
+      "quotes_na": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "stats": {
+      "file": "meccog_step1_H4.xlsx",
+      "papers_checked": 10,
+      "papers_full_text": 7,
+      "papers_abstract_only": 3,
+      "findings_checked": 14,
+      "quotes_verified_exact": 14,
+      "quotes_na": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "stats": {
+      "file": "meccog_step1_H5.xlsx",
+      "papers_checked": 12,
+      "papers_full_text": 11,
+      "papers_abstract_only": 1,
+      "findings_checked": 16,
+      "quotes_verified_exact": 16,
+      "quotes_na": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "hypothesis": "H1",
+    "papers": 11,
+    "findings": 19,
+    "commit_sha": "c19337bcb77acf95c19dc1bc10f14cb367c6fb55",
+    "out_path": "submissions/meccog_step1_H1.xlsx"
+  },
+  {
+    "hypothesis": "H2",
+    "papers": 12,
+    "findings": 15,
+    "commit_sha": "c19337bcb77acf95c19dc1bc10f14cb367c6fb55",
+    "out_path": "submissions/meccog_step1_H2.xlsx"
+  },
+  {
+    "hypothesis": "H3",
+    "papers": 12,
+    "findings": 14,
+    "commit_sha": "c19337bcb77acf95c19dc1bc10f14cb367c6fb55",
+    "out_path": "submissions/meccog_step1_H3.xlsx"
+  },
+  {
+    "hypothesis": "H4",
+    "papers": 10,
+    "findings": 14,
+    "commit_sha": "c19337bcb77acf95c19dc1bc10f14cb367c6fb55",
+    "out_path": "submissions/meccog_step1_H4.xlsx"
+  },
+  {
+    "hypothesis": "H5",
+    "papers": 12,
+    "findings": 16,
+    "commit_sha": "c19337bcb77acf95c19dc1bc10f14cb367c6fb55",
+    "out_path": "submissions/meccog_step1_H5.xlsx"
+  }
+]
